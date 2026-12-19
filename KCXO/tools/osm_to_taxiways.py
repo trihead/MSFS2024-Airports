@@ -372,7 +372,7 @@ def main(path):
     w(f"    <!-- GA parking: {len(parking)} tie-downs, APPROXIMATE (laid out on the aprons, not surveyed) -->")
     for i, (la, lo, hdg, _) in enumerate(parking):
         w(f'    <TaxiwayParking index="{i}" lat="{la:.7f}" lon="{lo:.7f}" heading="{hdg:.1f}" '
-          f'radius="{PARK_R:.1f}M" type="RAMP_GA_SMALL" name="PARKING" number="{i + 1}" pushBack="NONE"/>')
+          f'radius="{PARK_R:.1f}" type="RAMP_GA_SMALL" name="PARKING" number="{i + 1}" pushBack="NONE"/>')
     w("")
     w('    <TaxiName index="0" name=""/>')
     w("")
@@ -381,14 +381,14 @@ def main(path):
               'centerLine="TRUE" centerLineLighted="FALSE" leftEdge="SOLID" leftEdgeLighted="TRUE" '
               'rightEdge="SOLID" rightEdgeLighted="TRUE"')
     for s, e, num in rwy_paths:
-        w(f'    <TaxiwayPath type="RUNWAY" start="{s}" end="{e}" width="30.0M" weightLimit="0" '
+        w(f'    <TaxiwayPath type="RUNWAY" start="{s}" end="{e}" width="30.0" weightLimit="0" '
           f'surface="CONCRETE" drawSurface="FALSE" drawDetail="FALSE" centerLine="FALSE" '
           f'centerLineLighted="FALSE" leftEdge="NONE" leftEdgeLighted="FALSE" rightEdge="NONE" '
           f'rightEdgeLighted="FALSE" number="{num}" designator="NONE"/>')
     for s, e, width in edges:
-        w(f'    <TaxiwayPath type="TAXI" start="{s}" end="{e}" width="{width:.1f}M" {common} name="0"/>')
+        w(f'    <TaxiwayPath type="TAXI" start="{s}" end="{e}" width="{width:.1f}" {common} name="0"/>')
     for i, (la, lo, hdg, lp) in enumerate(parking):
-        w(f'    <TaxiwayPath type="PARKING" start="{lp}" end="{i}" width="10.7M" {common} name="0"/>')
+        w(f'    <TaxiwayPath type="PARKING" start="{lp}" end="{i}" width="10.7" {common} name="0"/>')
     print("\n".join(out))
     print(f"points={len(points)} holds={sum(1 for p in points if p[2] == 'HOLD_SHORT')} "
           f"taxi={len(edges)} runway={len(rwy_paths)} parking={len(parking)}", file=sys.stderr)

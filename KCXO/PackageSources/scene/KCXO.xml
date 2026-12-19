@@ -1639,5 +1639,11 @@
 		</Services>
 		<DeleteAirport deleteAllApproaches="FALSE" deleteAllApronLights="TRUE" deleteAllAprons="TRUE" deleteAllFrequencies="TRUE" deleteAllHelipads="FALSE" deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllTaxiways="TRUE" deleteAllVectorPlacement="FALSE" deleteAllBoundaryFences="FALSE" deleteAllJetways="FALSE" deleteAllControlTowers="TRUE" deleteAllDepartures="FALSE" deleteAllArrivals="FALSE" deleteAllPaintedElements="FALSE" deleteAllLightSupports="FALSE" deleteAllTaxiwaySigns="FALSE" deleteAllILSs="FALSE" deleteAllTerminalWaypoints="FALSE" deleteAllTerminalNDBs="FALSE" deleteAllProjectedMeshes="FALSE" deleteAllGLSs="FALSE"/>
 	</Airport>
+	<SceneryObject displayName="kcxo_hangar_12" lat="30.35575870000000" lon="-95.42074090000000" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="197.410000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{B038222A-052D-4BC0-8BC5-F54CFB6BA9A5}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_hangar_16" lat="30.35462680000000" lon="-95.41989270000001" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="106.880000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{BF7C2DC7-1FAF-4D78-B314-2AFF36E43B0F}" scale="1.000000"/>
+	</SceneryObject>
 </FSData>
 

@@ -4,7 +4,9 @@ Build the KCXO taxiway network, aprons and GA parking for the MSFS airport XML
 from OpenStreetMap data (osm-kcxo.txt in this folder).
 
 Usage:  python osm_to_taxiways.py osm-kcxo.txt [faa-kcxo.txt] > taxiways.xml
-Paste the output into PackageSources/scene/KCXO.xml, inside <Airport>.
+Paste the output into PackageSources/scene/KCXO.xml, inside <Airport>, in place of
+the taxiway elements and <Aprons> (MSFS writes taxiways first, then runways and aprons;
+move <Aprons> after the runways to match).
 
 Input format, one element per line:
   <type> <id> <k=v;k=v;...> <lat,lon> <lat,lon> ...
@@ -428,6 +430,34 @@ def main(path, extra=None):
 
     out = []
     w = out.append
+    w(f"    <!-- Taxiway points: {len(points)} -->")
+    for i, (la, lo, typ) in enumerate(points):
+        w(f'    <TaxiwayPoint index="{i}" type="{typ}" orientation="FORWARD" lat="{la:.7f}" lon="{lo:.7f}"/>')
+    w("")
+    w(f"    <!-- GA parking: {len(parking)} tie-downs, APPROXIMATE (laid out on the aprons, not surveyed) -->")
+    for i, (la, lo, hdg, _) in enumerate(parking):
+        w(f'    <TaxiwayParking index="{i}" lat="{la:.7f}" lon="{lo:.7f}" heading="{hdg:.1f}" '
+          f'radius="{PARK_R:.1f}" type="RAMP_GA_SMALL" name="PARKING" number="{i + 1}"/>')
+    w("")
+    names = [""] + sorted({wd[1] for s_, e_, wd in edges if wd[1]})
+    for i, nm in enumerate(names):
+        w(f'    <TaxiName index="{i}" name="{nm}"/>')
+    w("")
+    w(f"    <!-- Taxiway paths: {len(edges) + len(rwy_paths) + len(parking)} -->")
+    common = ('weightLimit="0" surface="ASPHALT" drawSurface="TRUE" drawDetail="TRUE" '
+              'centerLine="TRUE" leftEdge="SOLID" leftEdgeLighted="TRUE" '
+              'rightEdge="SOLID" rightEdgeLighted="TRUE"')
+    for s, e, num in rwy_paths:
+        w(f'    <TaxiwayPath type="RUNWAY" start="{s}" end="{e}" width="30.0" weightLimit="0" '
+          f'surface="CONCRETE" drawSurface="FALSE" drawDetail="FALSE" centerLine="FALSE" '
+          f'leftEdge="NONE" leftEdgeLighted="FALSE" rightEdge="NONE" '
+          f'rightEdgeLighted="FALSE" number="{num}" designator="NONE"/>')
+    for s, e, (width, nm) in edges:
+        w(f'    <TaxiwayPath type="TAXI" start="{s}" end="{e}" width="{width:.1f}" {common} '
+          f'name="{names.index(nm)}"/>')
+    for i, (la, lo, hdg, lp) in enumerate(parking):
+        w(f'    <TaxiwayPath type="PARKING" start="{lp}" end="{i}" width="10.7" {common} name="0"/>')
+    w("")
     w("    <!-- Aprons: " + ("FAA airport diagram ramps merged with OpenStreetMap" if extra
                           else "OpenStreetMap outlines") + " -->")
     w("    <Aprons>")
@@ -438,33 +468,6 @@ def main(path, extra=None):
         w("      </Apron>")
     w("    </Aprons>")
     w("")
-    w(f"    <!-- Taxiway points: {len(points)} -->")
-    for i, (la, lo, typ) in enumerate(points):
-        w(f'    <TaxiwayPoint index="{i}" type="{typ}" orientation="FORWARD" lat="{la:.7f}" lon="{lo:.7f}"/>')
-    w("")
-    w(f"    <!-- GA parking: {len(parking)} tie-downs, APPROXIMATE (laid out on the aprons, not surveyed) -->")
-    for i, (la, lo, hdg, _) in enumerate(parking):
-        w(f'    <TaxiwayParking index="{i}" lat="{la:.7f}" lon="{lo:.7f}" heading="{hdg:.1f}" '
-          f'radius="{PARK_R:.1f}" type="RAMP_GA_SMALL" name="PARKING" number="{i + 1}" pushBack="NONE"/>')
-    w("")
-    names = [""] + sorted({wd[1] for s_, e_, wd in edges if wd[1]})
-    for i, nm in enumerate(names):
-        w(f'    <TaxiName index="{i}" name="{nm}"/>')
-    w("")
-    w(f"    <!-- Taxiway paths: {len(edges) + len(rwy_paths) + len(parking)} -->")
-    common = ('weightLimit="0" surface="ASPHALT" drawSurface="TRUE" drawDetail="TRUE" '
-              'centerLine="TRUE" centerLineLighted="FALSE" leftEdge="SOLID" leftEdgeLighted="TRUE" '
-              'rightEdge="SOLID" rightEdgeLighted="TRUE"')
-    for s, e, num in rwy_paths:
-        w(f'    <TaxiwayPath type="RUNWAY" start="{s}" end="{e}" width="30.0" weightLimit="0" '
-          f'surface="CONCRETE" drawSurface="FALSE" drawDetail="FALSE" centerLine="FALSE" '
-          f'centerLineLighted="FALSE" leftEdge="NONE" leftEdgeLighted="FALSE" rightEdge="NONE" '
-          f'rightEdgeLighted="FALSE" number="{num}" designator="NONE"/>')
-    for s, e, (width, nm) in edges:
-        w(f'    <TaxiwayPath type="TAXI" start="{s}" end="{e}" width="{width:.1f}" {common} '
-          f'name="{names.index(nm)}"/>')
-    for i, (la, lo, hdg, lp) in enumerate(parking):
-        w(f'    <TaxiwayPath type="PARKING" start="{lp}" end="{i}" width="10.7" {common} name="0"/>')
     print("\n".join(out))
     print(f"points={len(points)} holds={sum(1 for p in points if p[2] == 'HOLD_SHORT')} "
           f"taxi={len(edges)} runway={len(rwy_paths)} parking={len(parking)}", file=sys.stderr)

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AssetPackage Version="0.1.0">
+  <PackageOrderHint>CUSTOM_AIRPORT</PackageOrderHint>
   <ItemSettings>
     <ContentType>SCENERY</ContentType>
     <Title>KCXO Conroe-North Houston Regional</Title>

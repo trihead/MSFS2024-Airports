@@ -1618,7 +1618,7 @@
 		</Aprons>
 		<PaintedElements/>
 		<ApronEdgeLights/>
-		<Tower lat="30.35492000000000" lon="-95.41868000000000" alt="95.00000000000000" overrideSize="SMALL"/>
+		<Tower lat="30.35492000000000" lon="-95.41868000000000" alt="93.00000000000000" overrideSize="SMALL"/>
 		<Com frequency="118.325000" type="ATIS" name="Conroe ATIS"/>
 		<Com frequency="124.125000" type="TOWER" name="Conroe Tower"/>
 		<Com frequency="124.125000" type="CTAF" name="Conroe CTAF"/>

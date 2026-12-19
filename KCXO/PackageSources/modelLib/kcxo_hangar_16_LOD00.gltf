@@ -45,13 +45,13 @@
 			"name":"KCXO_H_Wall",
 			"pbrMetallicRoughness":{
 				"baseColorFactor":[
-					1,
-					1,
-					1,
+					0.800000011920929,
+					0.8100000023841858,
+					0.8100000023841858,
 					1
 				],
-				"metallicFactor":1,
-				"roughnessFactor":1
+				"metallicFactor":0.10000000149011612,
+				"roughnessFactor":0.550000011920929
 			}
 		},
 		{
@@ -66,13 +66,13 @@
 			"name":"KCXO_H_Roof",
 			"pbrMetallicRoughness":{
 				"baseColorFactor":[
-					1,
-					1,
-					1,
+					0.699999988079071,
+					0.7099999785423279,
+					0.7099999785423279,
 					1
 				],
-				"metallicFactor":1,
-				"roughnessFactor":1
+				"metallicFactor":0.5,
+				"roughnessFactor":0.4000000059604645
 			}
 		},
 		{
@@ -87,13 +87,13 @@
 			"name":"KCXO_H_Trim",
 			"pbrMetallicRoughness":{
 				"baseColorFactor":[
-					1,
-					1,
-					1,
+					0.33000001311302185,
+					0.3400000035762787,
+					0.36000001430511475,
 					1
 				],
-				"metallicFactor":1,
-				"roughnessFactor":1
+				"metallicFactor":0.30000001192092896,
+				"roughnessFactor":0.5
 			}
 		},
 		{
@@ -108,13 +108,13 @@
 			"name":"KCXO_H_Interior",
 			"pbrMetallicRoughness":{
 				"baseColorFactor":[
-					1,
-					1,
-					1,
+					0.02500000037252903,
+					0.027000000700354576,
+					0.029999999329447746,
 					1
 				],
-				"metallicFactor":1,
-				"roughnessFactor":1
+				"metallicFactor":0,
+				"roughnessFactor":0.8999999761581421
 			}
 		},
 		{
@@ -129,13 +129,13 @@
 			"name":"KCXO_H_Window",
 			"pbrMetallicRoughness":{
 				"baseColorFactor":[
-					1,
-					1,
-					1,
+					0.03999999910593033,
+					0.05000000074505806,
+					0.05999999865889549,
 					1
 				],
-				"metallicFactor":1,
-				"roughnessFactor":1
+				"metallicFactor":0.20000000298023224,
+				"roughnessFactor":0.15000000596046448
 			}
 		},
 		{
@@ -150,13 +150,13 @@
 			"name":"KCXO_H_DoorPanel",
 			"pbrMetallicRoughness":{
 				"baseColorFactor":[
-					1,
-					1,
-					1,
+					0.8600000143051147,
+					0.8700000047683716,
+					0.8700000047683716,
 					1
 				],
-				"metallicFactor":1,
-				"roughnessFactor":1
+				"metallicFactor":0.20000000298023224,
+				"roughnessFactor":0.44999998807907104
 			}
 		},
 		{
@@ -171,13 +171,13 @@
 			"name":"KCXO_H_Clerestory",
 			"pbrMetallicRoughness":{
 				"baseColorFactor":[
-					1,
-					1,
-					1,
+					0.7799999713897705,
+					0.8199999928474426,
+					0.8500000238418579,
 					1
 				],
-				"metallicFactor":1,
-				"roughnessFactor":1
+				"metallicFactor":0,
+				"roughnessFactor":0.30000001192092896
 			}
 		}
 	],

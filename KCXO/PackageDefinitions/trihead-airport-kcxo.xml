@@ -12,6 +12,14 @@
     <CanBeReferenced>false</CanBeReferenced>
   </Flags>
   <AssetGroups>
+    <AssetGroup Name="trihead-airport-kcxo-modellib">
+      <Type>ModelLib</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\modelLib\</AssetDir>
+      <OutputDir>scenery\trihead\kcxo\</OutputDir>
+    </AssetGroup>
     <AssetGroup Name="trihead-airport-kcxo-scene">
       <Type>BGL</Type>
       <Flags>

@@ -1618,7 +1618,11 @@
 		</Aprons>
 		<PaintedElements/>
 		<ApronEdgeLights/>
-		<Tower lat="30.35492000000000" lon="-95.41868000000000" alt="99.00000000000000" overrideSize="SMALL"/>
+		<Tower lat="30.35492000000000" lon="-95.41868000000000" alt="99.00000000000000">
+			<SceneryObject displayName="kcxo_tower" lat="30.35492000000000" lon="-95.41868000000000" alt="0.00000000000000" altitudeIsAgl="TRUE" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" snapToGround="TRUE" snapToNormal="FALSE">
+				<LibraryObject name="{792a3d4d-387e-4348-a75b-3f68c326d3fb}" scale="1.000000"/>
+			</SceneryObject>
+		</Tower>
 		<Com frequency="118.325000" type="ATIS" name="Conroe ATIS"/>
 		<Com frequency="124.125000" type="TOWER" name="Conroe Tower"/>
 		<Com frequency="124.125000" type="CTAF" name="Conroe CTAF"/>

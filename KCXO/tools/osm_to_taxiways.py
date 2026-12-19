@@ -444,18 +444,27 @@ def main(path, extra=None):
         w(f'    <TaxiName index="{i}" name="{nm}"/>')
     w("")
     w(f"    <!-- Taxiway paths: {len(edges) + len(rwy_paths) + len(parking)} -->")
-    common = ('weightLimit="0" surface="ASPHALT" drawSurface="TRUE" drawDetail="TRUE" '
+    common = ('weightLimit="0" surface="ASPHALT" drawDetail="TRUE" '
               'centerLine="TRUE" leftEdge="NONE" rightEdge="NONE"')
     # No painted edge lines (Payam's preference); taxiways keep edge lights.
+    # Paths that lie on an apron don't draw their own surface: the apron does.
     taxi_common = common + ' leftEdgeLighted="TRUE" rightEdgeLighted="TRUE"'
-    park_common = common + ' leftEdgeLighted="FALSE" rightEdgeLighted="FALSE"'
+    park_common = common + ' drawSurface="FALSE" leftEdgeLighted="FALSE" rightEdgeLighted="FALSE"'
+
+    def on_apron(a, b, n=9):
+        hits = sum(any(inside(((a[0] * (n - 1 - k) + b[0] * k) / (n - 1),
+                               (a[1] * (n - 1 - k) + b[1] * k) / (n - 1)), q)
+                       for q in aprons) for k in range(n))
+        return hits / n >= 0.75
     for s, e, num in rwy_paths:
         w(f'    <TaxiwayPath type="RUNWAY" start="{s}" end="{e}" width="30.0" weightLimit="0" '
           f'surface="CONCRETE" drawSurface="FALSE" drawDetail="FALSE" centerLine="FALSE" '
           f'leftEdge="NONE" leftEdgeLighted="FALSE" rightEdge="NONE" '
           f'rightEdgeLighted="FALSE" number="{num}" designator="NONE"/>')
     for s, e, (width, nm) in edges:
+        draw = "FALSE" if on_apron(P(s), P(e)) else "TRUE"
         w(f'    <TaxiwayPath type="TAXI" start="{s}" end="{e}" width="{width:.1f}" {taxi_common} '
+          f'drawSurface="{draw}" '
           f'name="{names.index(nm)}"/>')
     for i, (la, lo, hdg, lp) in enumerate(parking):
         w(f'    <TaxiwayPath type="PARKING" start="{lp}" end="{i}" width="10.7" {park_common} name="0"/>')

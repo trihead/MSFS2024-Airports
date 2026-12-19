@@ -38,6 +38,7 @@ RUNWAYS = {  # OSM runway way id -> (primary number, hold-short distance in m)
 # OSM ways tagged taxiway that are really service roads: skip them.
 SKIP_WAYS = {"346644560", "346644568"}
 GRID_ANGLE = 17.0  # degrees true
+PARK_R = 9.0       # parking radius in m, also the clearance from hangars and apron edges
 
 
 def xy(p):
@@ -185,8 +186,17 @@ def main(path):
             if p in rwy_of:
                 rwy_nodes[rwy_of[p]].add(p)
         for a, b in zip(pts, pts[1:]):
+            # A stretch that runs along a runway centreline is a RUNWAY path, not a taxiway.
+            if a in rwy_of and b in rwy_of and rwy_of[a] == rwy_of[b]:
+                continue
             if dist(a, b) >= 0.5:
                 edges.append([pid(a), pid(b), width])
+
+    # Where the two runways cross, join both runways' paths.
+    for rid, pts in runways.items():
+        for p in pts:
+            if any(p in other for oid, other in runways.items() if oid != rid):
+                rwy_nodes[rid].add(p)
 
     # 2. Hold-short points: wherever a taxiway edge crosses the hold-line
     #    distance from a runway centreline, split it and mark the point.
@@ -210,10 +220,16 @@ def main(path):
                 else:
                     hi = mid
             hp = ll(ax + lo * (bx - ax), ay + lo * (by - ay))
-            # Reuse a hold point that is already within 3 m (two edges meeting there).
-            near = [i for i, q in enumerate(points) if q[2] == "HOLD_SHORT" and dist(hp, P(i)) < 3]
-            h = near[0] if near else pid(hp, "HOLD_SHORT")
-            new_edges += [[s, h, wd], [h, e, wd]]
+            # If the hold line falls within 3 m of this edge's own end, mark that
+            # end instead of splitting; otherwise split this edge only.
+            end = next((i for i in (s, e) if dist(hp, P(i)) < 3), None)
+            if end is not None:
+                points[end][2] = "HOLD_SHORT"
+                new_edges.append([s, e, wd])
+            else:
+                h = len(points)
+                points.append([hp[0], hp[1], "HOLD_SHORT"])
+                new_edges += [[s, h, wd], [h, e, wd]]
         edges = new_edges
 
     # 3. Runway paths between the points where taxiways join each runway.
@@ -259,9 +275,9 @@ def main(path):
             spots = []
             for side in (-1, 1):
                 sp = ll(fx + side * 15 * nx, fy + side * 15 * ny)
-                if (inside(sp, poly) and edge_dist(sp, poly) > 5 and not blocked(sp, 6)
+                if (inside(sp, poly) and edge_dist(sp, poly) > PARK_R and not blocked(sp, PARK_R)
                         and all(point_seg_dist(sp, q1, q2) > 12 for q1, q2 in osm_segs)
-                        and all(dist(sp, (q[0], q[1])) > 16 for q in parking + spots)):
+                        and all(dist(sp, (q[0], q[1])) >= 2 * PARK_R for q in parking + spots)):
                     spots.append(sp)
             if spots:
                 f = pid(ll(fx, fy))
@@ -316,9 +332,9 @@ def main(path):
                 for u, lp in zip(lane_us, lane):
                     for side in (-1, 1):
                         sp = at(u, v + side * 15)
-                        if (inside(sp, poly) and edge_dist(sp, poly) > 5 and not blocked(sp, 6)
+                        if (inside(sp, poly) and edge_dist(sp, poly) > PARK_R and not blocked(sp, PARK_R)
                                 and all(point_seg_dist(sp, a, b) > 12 for a, b in osm_segs)
-                                and all(dist(sp, (q[0], q[1])) > 16 for q in parking + spots)):
+                                and all(dist(sp, (q[0], q[1])) >= 2 * PARK_R for q in parking + spots)):
                             spots.append((sp[0], sp[1], heading(sp, lp), lp))
                 if links and spots:
                     ids = [pid(p) for p in lane]
@@ -329,6 +345,14 @@ def main(path):
                     parking += [(la, lo, h, pid(lp)) for la, lo, h, lp in spots]
                     osm_segs += [(P(a), P(b)) for a, b in zip(ids, ids[1:])]
             v += 60
+
+    seen, uniq = set(), []
+    for s_, e_, wd in edges:
+        k = (min(s_, e_), max(s_, e_))
+        if k not in seen and s_ != e_:
+            seen.add(k)
+            uniq.append([s_, e_, wd])
+    edges = uniq
 
     out = []
     w = out.append
@@ -348,7 +372,7 @@ def main(path):
     w(f"    <!-- GA parking: {len(parking)} tie-downs, APPROXIMATE (laid out on the aprons, not surveyed) -->")
     for i, (la, lo, hdg, _) in enumerate(parking):
         w(f'    <TaxiwayParking index="{i}" lat="{la:.7f}" lon="{lo:.7f}" heading="{hdg:.1f}" '
-          f'radius="9.0M" type="RAMP_GA_SMALL" name="PARKING" number="{i + 1}" pushBack="NONE"/>')
+          f'radius="{PARK_R:.1f}M" type="RAMP_GA_SMALL" name="PARKING" number="{i + 1}" pushBack="NONE"/>')
     w("")
     w('    <TaxiName index="0" name=""/>')
     w("")

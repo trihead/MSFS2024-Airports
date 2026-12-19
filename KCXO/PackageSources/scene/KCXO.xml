@@ -1339,9 +1339,12 @@
 		</Runway>
 		<Helipad parentGroupID="1" groupIndex="6" type="H" lat="30.34527417342359" lon="-95.40954079892229" alt="73.49949841689649" heading="144.840317" length="12.000000" width="12.000000" surface="CONCRETE" closed="FALSE" transparent="FALSE" excludeVegetationAround="0" excludeBuildings="FALSE"/>
 		<Helipad parentGroupID="1" groupIndex="7" type="H" lat="30.34537030022654" lon="-95.40939055696096" alt="73.50000983476639" heading="147.929672" length="12.000000" width="12.000000" surface="CONCRETE" closed="FALSE" transparent="FALSE" excludeVegetationAround="0" excludeBuildings="FALSE"/>
-		<Tower parentGroupID="1" groupIndex="1" lat="30.35496965098400" lon="-95.41845540363111" alt="70.69848457017103">
+		<Tower parentGroupID="1" groupIndex="1" lat="30.35496965098400" lon="-95.41845540363111" alt="70.69455472356059">
 			<SceneryObject displayName="kcxo_tower" lat="30.35496965098400" lon="-95.41845540363111" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 				<LibraryObject name="{792A3D4D-387E-4348-A75B-3F68C326D3FB}" scale="1.000000"/>
+				<AttachedObject attachpointName="" pitch="0.000000" bank="0.000000" heading="0.000000">
+					<Beacon type="CIVILIAN" baseType="AIRPORT"/>
+				</AttachedObject>
 			</SceneryObject>
 		</Tower>
 		<Aprons>

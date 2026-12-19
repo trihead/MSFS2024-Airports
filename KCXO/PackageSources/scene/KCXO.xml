@@ -28,6 +28,22 @@
     airportTestRadius="5000.0M"
     applyFlatten="FALSE">
 
+    <!-- Replace the stock KCXO runways, starts and frequencies with the ones below.
+         Stock taxiways, aprons, parking and approaches are kept until our own are drawn. -->
+    <DeleteAirport
+      deleteAllApproaches="FALSE"
+      deleteAllApronLights="FALSE"
+      deleteAllAprons="FALSE"
+      deleteAllFrequencies="TRUE"
+      deleteAllHelipads="FALSE"
+      deleteAllRunways="TRUE"
+      deleteAllStarts="TRUE"
+      deleteAllTaxiways="FALSE"
+      deleteAllBlastFences="FALSE"
+      deleteAllBoundaryFences="FALSE"
+      deleteAllControlTowers="FALSE"
+      deleteAllJetways="FALSE"/>
+
     <!-- Fuel -->
     <Services>
       <Fuel type="100" availability="YES"/>
@@ -85,12 +101,15 @@
         secondaryStol="FALSE"/>
       <Lights center="NONE" edge="HIGH" centerRed="FALSE"/>
       <!-- Rwy 14: MALSR, 1400 ft -->
-      <ApproachLights end="PRIMARY" system="MALSR" strobes="0" reil="FALSE" touchdown="FALSE" endLights="TRUE"/>
+      <ApproachLights end="PRIMARY" system="MALSR" strobes="5" reil="FALSE" touchdown="FALSE" endLights="TRUE"/>
       <!-- Rwy 32: REIL only -->
       <ApproachLights end="SECONDARY" system="NONE" strobes="0" reil="TRUE" touchdown="FALSE" endLights="TRUE"/>
       <Vasi end="PRIMARY" type="PAPI4" side="LEFT" biasX="15.0M" biasZ="300.0M" spacing="9.0M" pitch="3.00"/>
       <Vasi end="SECONDARY" type="PAPI2" side="LEFT" biasX="15.0M" biasZ="300.0M" spacing="9.0M" pitch="3.00"/>
-      <!-- ILS 14: I-CXO 108.70, DME channel 24X -->
+      <!-- ILS 14: I-CXO 108.70, DME channel 24X.
+           Glideslope placed 305 m past the threshold, 122 m left of centerline
+           (about 52 ft threshold crossing height). The published antenna position
+           put the touchdown point ~890 m down the runway, so it was not used. -->
       <Ils
         lat="30.34479400"
         lon="-95.40625100"
@@ -104,7 +123,7 @@
         width="3.29"
         name="ILS RWY 14"
         backCourse="FALSE">
-        <GlideSlope lat="30.35674400" lon="-95.41418600" alt="71.66M" pitch="3.00" range="27N"/>
+        <GlideSlope lat="30.36105527" lon="-95.41760400" alt="71.66M" pitch="3.00" range="27N"/>
         <Dme lat="30.34438300" lon="-95.40695500" alt="73.50M" range="27N"/>
       </Ils>
     </Runway>

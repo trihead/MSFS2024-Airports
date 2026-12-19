@@ -3,7 +3,7 @@
 Build the KCXO taxiway network, aprons and GA parking for the MSFS airport XML
 from OpenStreetMap data (osm-kcxo.txt in this folder).
 
-Usage:  python osm_to_taxiways.py osm-kcxo.txt > taxiways.xml
+Usage:  python osm_to_taxiways.py osm-kcxo.txt [faa-kcxo.txt] > taxiways.xml
 Paste the output into PackageSources/scene/KCXO.xml, inside <Airport>.
 
 Input format, one element per line:
@@ -139,13 +139,71 @@ def parse(path):
     return els
 
 
-def main(path):
+# Taxiway letters, read off the FAA airport diagram (AL-5573): each label's
+# position. A label names the nearest OSM taxiway way within 45 m; the short
+# fillets and stubs then take the name of the way they join.
+LABELS = [
+    ("A", 30.36062, -95.42063), ("A", 30.35781, -95.41816), ("A", 30.35446, -95.41555),
+    ("A", 30.34991, -95.41297), ("A", 30.34663, -95.40932), ("A", 30.34535, -95.40772),
+    ("B", 30.35297, -95.41727), ("B", 30.35399, -95.41426),
+    ("C", 30.34942, -95.41696),
+    ("D", 30.35529, -95.41707), ("D", 30.35345, -95.41767), ("D", 30.35186, -95.41829),
+    ("D", 30.34977, -95.41901), ("D", 30.34692, -95.42019),
+    ("F", 30.34864, -95.42219), ("F", 30.34837, -95.41749), ("F", 30.34829, -95.41388),
+    ("F", 30.34826, -95.40994),
+    ("H", 30.35519, -95.41812),
+    ("J", 30.35888, -95.41834), ("J", 30.35965, -95.41560), ("J", 30.35709, -95.42072),
+    ("K", 30.35752, -95.41727),
+    ("L", 30.35087, -95.41188),
+    ("R", 30.35012, -95.41927),
+]
+PARALLELS = {"A", "D", "F", "J"}
+
+
+def name_ways(taxi, runways):
+    def way_dist(p, pts):
+        return min(point_seg_dist(p, a, b) for a, b in zip(pts, pts[1:]))
+
+    long_ways = [(oid, pts) for oid, pts in taxi if poly_len(pts) > 60]
+    names = {}
+    for nm, la, lo in LABELS:
+        oid, pts = min(long_ways, key=lambda w: way_dist((la, lo), w[1]))
+        if way_dist((la, lo), pts) < 45:
+            names[oid] = nm
+    rwy_nodes = {p for pts in runways.values() for p in pts}
+    # Unnamed ways take a neighbour's name: a connector's name before a
+    # parallel taxiway's. Repeat so chains of short pieces fill in.
+    for _ in range(4):
+        ends = {}
+        for oid, pts in taxi:
+            if oid in names:
+                for p in pts:
+                    if p not in rwy_nodes:
+                        ends.setdefault(p, set()).add(names[oid])
+        for oid, pts in taxi:
+            if oid in names or poly_len(pts) > 250:
+                continue
+            near = set().union(*(ends.get(p, set()) for p in (pts[0], pts[-1])))
+            if near:
+                pick = sorted(near - PARALLELS) or sorted(near)
+                names[oid] = pick[0]
+    return names
+
+
+def main(path, extra=None):
     els = parse(path)
     runways = {oid: pts for t, oid, tg, pts in els if tg.get("aeroway") == "runway"}
     taxi = [(oid, pts) for t, oid, tg, pts in els
             if tg.get("aeroway") == "taxiway" and oid not in SKIP_WAYS]
     aprons = [pts for t, oid, tg, pts in els if tg.get("aeroway") == "apron"]
     hangars = [pts for t, oid, tg, pts in els if tg.get("aeroway") == "hangar"]
+    if extra:
+        # Ramps and buildings traced from the FAA airport diagram. Its aprons
+        # (already merged with the OSM ones) replace the OSM aprons.
+        xels = parse(extra)
+        aprons = [pts for t, oid, tg, pts in xels if tg.get("aeroway") == "apron"] or aprons
+        hangars += [pts for t, oid, tg, pts in xels if tg.get("building")]
+    way_name = name_ways(taxi, runways)
 
     rwy_of = {}  # runway node -> runway way id
     for rid, pts in runways.items():
@@ -190,7 +248,7 @@ def main(path):
             if a in rwy_of and b in rwy_of and rwy_of[a] == rwy_of[b]:
                 continue
             if dist(a, b) >= 0.5:
-                edges.append([pid(a), pid(b), width])
+                edges.append([pid(a), pid(b), (width, way_name.get(oid, ""))])
 
     # Where the two runways cross, join both runways' paths.
     for rid, pts in runways.items():
@@ -292,6 +350,12 @@ def main(path):
         cx = sum(xy(p)[0] for p in poly[:-1]) / (len(poly) - 1)
         cy = sum(xy(p)[1] for p in poly[:-1]) / (len(poly) - 1)
         corners = [xy(p) for p in poly]
+        # Line the lanes up with the apron's own long axis (principal axis of
+        # its outline); fall back to the hangar-row angle for squarish aprons.
+        sxx = sum((x - cx) ** 2 for x, y in corners)
+        syy = sum((y - cy) ** 2 for x, y in corners)
+        sxy = sum((x - cx) * (y - cy) for x, y in corners)
+        rot = (math.atan2(2 * sxy, syy - sxx) / 2) if abs(sxx - syy) + abs(sxy) > 1e-6 else math.radians(GRID_ANGLE)
         for axis in (0, 1):
             # axis 0: lanes run along GRID_ANGLE; axis 1: across it.
             ang = rot + axis * math.pi / 2
@@ -305,8 +369,9 @@ def main(path):
         def at(u, v):
             return ll(cx + u * ux + v * vx, cy + u * uy + v * vy)
 
-        v = min(vs) + 22
+        v = min(vs) + 15
         while v < max(vs) - 10:
+            placed = False
             # Longest stretch of this lane that is on the apron and clear.
             run, best, u = [], [], min(us)
             while u <= max(us):
@@ -322,12 +387,17 @@ def main(path):
             if len(best) * 2 >= 30:
                 lane_us = [best[0] + k * 18 for k in range(int((best[-1] - best[0]) / 18) + 1)]
                 lane = [at(u, v) for u in lane_us]
-                # Join the lane ends to the nearest taxiway point, if close and clear.
+                # Join the lane to the network: each end to its nearest taxiway
+                # point, or else the closest lane point, if close and clear.
                 links = []
                 for end in (lane[0], lane[-1]):
                     j = min(range(len(points)), key=lambda i: dist(end, P(i)))
-                    if dist(end, P(j)) < 70 and not seg_hits_hangar(end, P(j)):
+                    if dist(end, P(j)) < 90 and not seg_hits_hangar(end, P(j)):
                         links.append((end, j))
+                if not links:
+                    d, lp, j = min((dist(lp, P(i)), lp, i) for lp in lane for i in range(len(points)))
+                    if d < 130 and not seg_hits_hangar(lp, P(j)):
+                        links.append((lp, j))
                 spots = []
                 for u, lp in zip(lane_us, lane):
                     for side in (-1, 1):
@@ -339,12 +409,14 @@ def main(path):
                 if links and spots:
                     ids = [pid(p) for p in lane]
                     for a, b in zip(ids, ids[1:]):
-                        edges.append([a, b, 10.7])
+                        edges.append([a, b, (10.7, "")])
                     for end, j in links:
-                        edges.append([j, pid(end), 10.7])
+                        edges.append([j, pid(end), (10.7, "")])
                     parking += [(la, lo, h, pid(lp)) for la, lo, h, lp in spots]
                     osm_segs += [(P(a), P(b)) for a, b in zip(ids, ids[1:])]
-            v += 60
+                    placed = True
+            # After a lane, leave room for its tie-downs and the next lane's.
+            v += 48 if placed else 6
 
     seen, uniq = set(), []
     for s_, e_, wd in edges:
@@ -356,7 +428,8 @@ def main(path):
 
     out = []
     w = out.append
-    w("    <!-- Aprons: OpenStreetMap outlines -->")
+    w("    <!-- Aprons: " + ("FAA airport diagram ramps merged with OpenStreetMap" if extra
+                          else "OpenStreetMap outlines") + " -->")
     w("    <Aprons>")
     for poly in aprons:
         w('      <Apron surface="CONCRETE" drawSurface="TRUE" drawDetail="TRUE">')
@@ -374,7 +447,9 @@ def main(path):
         w(f'    <TaxiwayParking index="{i}" lat="{la:.7f}" lon="{lo:.7f}" heading="{hdg:.1f}" '
           f'radius="{PARK_R:.1f}" type="RAMP_GA_SMALL" name="PARKING" number="{i + 1}" pushBack="NONE"/>')
     w("")
-    w('    <TaxiName index="0" name=""/>')
+    names = [""] + sorted({wd[1] for s_, e_, wd in edges if wd[1]})
+    for i, nm in enumerate(names):
+        w(f'    <TaxiName index="{i}" name="{nm}"/>')
     w("")
     w(f"    <!-- Taxiway paths: {len(edges) + len(rwy_paths) + len(parking)} -->")
     common = ('weightLimit="0" surface="ASPHALT" drawSurface="TRUE" drawDetail="TRUE" '
@@ -385,8 +460,9 @@ def main(path):
           f'surface="CONCRETE" drawSurface="FALSE" drawDetail="FALSE" centerLine="FALSE" '
           f'centerLineLighted="FALSE" leftEdge="NONE" leftEdgeLighted="FALSE" rightEdge="NONE" '
           f'rightEdgeLighted="FALSE" number="{num}" designator="NONE"/>')
-    for s, e, width in edges:
-        w(f'    <TaxiwayPath type="TAXI" start="{s}" end="{e}" width="{width:.1f}" {common} name="0"/>')
+    for s, e, (width, nm) in edges:
+        w(f'    <TaxiwayPath type="TAXI" start="{s}" end="{e}" width="{width:.1f}" {common} '
+          f'name="{names.index(nm)}"/>')
     for i, (la, lo, hdg, lp) in enumerate(parking):
         w(f'    <TaxiwayPath type="PARKING" start="{lp}" end="{i}" width="10.7" {common} name="0"/>')
     print("\n".join(out))
@@ -395,4 +471,4 @@ def main(path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)

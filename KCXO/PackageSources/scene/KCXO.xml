@@ -1618,6 +1618,7 @@
 		</Aprons>
 		<PaintedElements/>
 		<ApronEdgeLights/>
+		<Tower lat="30.35492000000000" lon="-95.41868000000000" alt="95.00000000000000" overrideSize="SMALL"/>
 		<Com frequency="118.325000" type="ATIS" name="Conroe ATIS"/>
 		<Com frequency="124.125000" type="TOWER" name="Conroe Tower"/>
 		<Com frequency="124.125000" type="CTAF" name="Conroe CTAF"/>
@@ -1629,7 +1630,7 @@
 			<Fuel type="100" availability="YES"/>
 			<Fuel type="JETA" availability="YES"/>
 		</Services>
-		<DeleteAirport deleteAllApproaches="FALSE" deleteAllApronLights="TRUE" deleteAllAprons="TRUE" deleteAllFrequencies="TRUE" deleteAllHelipads="FALSE" deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllTaxiways="TRUE" deleteAllVectorPlacement="FALSE" deleteAllBoundaryFences="FALSE" deleteAllJetways="FALSE" deleteAllControlTowers="FALSE" deleteAllDepartures="FALSE" deleteAllArrivals="FALSE" deleteAllPaintedElements="FALSE" deleteAllLightSupports="FALSE" deleteAllTaxiwaySigns="FALSE" deleteAllILSs="FALSE" deleteAllTerminalWaypoints="FALSE" deleteAllTerminalNDBs="FALSE" deleteAllProjectedMeshes="FALSE" deleteAllGLSs="FALSE"/>
+		<DeleteAirport deleteAllApproaches="FALSE" deleteAllApronLights="TRUE" deleteAllAprons="TRUE" deleteAllFrequencies="TRUE" deleteAllHelipads="FALSE" deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllTaxiways="TRUE" deleteAllVectorPlacement="FALSE" deleteAllBoundaryFences="FALSE" deleteAllJetways="FALSE" deleteAllControlTowers="TRUE" deleteAllDepartures="FALSE" deleteAllArrivals="FALSE" deleteAllPaintedElements="FALSE" deleteAllLightSupports="FALSE" deleteAllTaxiwaySigns="FALSE" deleteAllILSs="FALSE" deleteAllTerminalWaypoints="FALSE" deleteAllTerminalNDBs="FALSE" deleteAllProjectedMeshes="FALSE" deleteAllGLSs="FALSE"/>
 	</Airport>
 </FSData>
 

@@ -25,6 +25,7 @@ What it does:
 
 Map data (c) OpenStreetMap contributors, ODbL 1.0.
 """
+import heapq
 import math
 import re
 import sys
@@ -446,9 +447,27 @@ def main(path, extra=None):
     w(f"    <!-- Taxiway paths: {len(edges) + len(rwy_paths) + len(parking)} -->")
     common = ('weightLimit="0" surface="ASPHALT" drawDetail="TRUE" '
               'centerLine="TRUE" leftEdge="NONE" rightEdge="NONE"')
-    # No painted edge lines (Payam's preference); taxiways keep edge lights.
-    # Paths that lie on an apron don't draw their own surface: the apron does.
-    taxi_common = common + ' leftEdgeLighted="TRUE" rightEdgeLighted="TRUE"'
+    # No painted edge lines (Payam's preference). Blue edge lights only on
+    # lettered taxiways near the runway hold-shorts, as at the real airport:
+    # a path is lit when it ends within LIGHT_R metres (along the network) of
+    # a hold-short point. Paths on an apron don't draw their own surface.
+    LIGHT_R = 30.0
+    adj = {}
+    for s_, e_, _ in edges + rwy_paths:
+        L = dist(P(s_), P(e_))
+        adj.setdefault(s_, []).append((e_, L))
+        adj.setdefault(e_, []).append((s_, L))
+    hold_d = {i: 0.0 for i, p in enumerate(points) if p[2] == "HOLD_SHORT"}
+    heap = [(0.0, i) for i in hold_d]
+    while heap:
+        d0, u = heapq.heappop(heap)
+        if d0 > hold_d.get(u, 1e9):
+            continue
+        for v, L in adj.get(u, []):
+            if d0 + L < hold_d.get(v, 1e9):
+                hold_d[v] = d0 + L
+                heapq.heappush(heap, (d0 + L, v))
+    taxi_common = common
     park_common = common + ' drawSurface="FALSE" leftEdgeLighted="FALSE" rightEdgeLighted="FALSE"'
 
     def on_apron(a, b, n=9):
@@ -463,8 +482,9 @@ def main(path, extra=None):
           f'rightEdgeLighted="FALSE" number="{num}" designator="NONE"/>')
     for s, e, (width, nm) in edges:
         draw = "FALSE" if on_apron(P(s), P(e)) else "TRUE"
+        lit = "TRUE" if nm and min(hold_d.get(s, 1e9), hold_d.get(e, 1e9)) < LIGHT_R else "FALSE"
         w(f'    <TaxiwayPath type="TAXI" start="{s}" end="{e}" width="{width:.1f}" {taxi_common} '
-          f'drawSurface="{draw}" '
+          f'drawSurface="{draw}" leftEdgeLighted="{lit}" rightEdgeLighted="{lit}" '
           f'name="{names.index(nm)}"/>')
     for i, (la, lo, hdg, lp) in enumerate(parking):
         w(f'    <TaxiwayPath type="PARKING" start="{lp}" end="{i}" width="10.7" {park_common} name="0"/>')

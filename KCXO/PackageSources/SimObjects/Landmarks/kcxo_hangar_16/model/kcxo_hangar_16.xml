@@ -6,14 +6,15 @@
 		<LOD minSize="0.0" ModelFile="kcxo_hangar_16_LOD02.gltf"/>
 	</LODS>
 	<Behaviors>
+		<Include ModelBehaviorFile="Asobo\Misc\SimObjects.xml"/>
 		<!-- Doors open between 07:00 and 19:00 sim local time (frame 0 = closed, 100 = open). -->
 		<Component ID="kcxo_hangar_16_doors">
-			<Animation Name="kcxo_h16_doors" Guid="{7a2e4c19-3b8d-4f60-a1c5-9e7d2b6f0c43}" Length="100" Type="Sim" TypeParam="AutoPlay">
-				<Parameter>
-					<Code>(E:LOCAL TIME, seconds) 25200 &gt; (E:LOCAL TIME, seconds) 68400 &lt; and 100 *</Code>
-					<Lag>8</Lag>
-				</Parameter>
-			</Animation>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>kcxo_h16_doors</ANIM_NAME>
+				<ANIM_CODE>(E:LOCAL TIME, seconds) 25200 &gt; (E:LOCAL TIME, seconds) 68400 &lt; and 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>8</ANIM_LAG>
+			</UseTemplate>
 		</Component>
 	</Behaviors>
 </ModelInfo>

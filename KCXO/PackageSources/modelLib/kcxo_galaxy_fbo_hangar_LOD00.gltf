@@ -19,8 +19,7 @@
 			"name":"Scene",
 			"nodes":[
 				0,
-				1,
-				2
+				1
 			]
 		}
 	],
@@ -60,21 +59,7 @@
 			"translation":[
 				0,
 				4,
-				-110.99999237060547
-			]
-		},
-		{
-			"extensions":{
-				"ASOBO_unique_id":{
-					"id":"kcxo_galaxy_connector"
-				}
-			},
-			"mesh":2,
-			"name":"kcxo_galaxy_connector",
-			"translation":[
-				7.428938865661621,
-				0,
-				115.69867706298828
+				-100.9000015258789
 			]
 		}
 	],
@@ -229,61 +214,6 @@
 				},
 				"roughnessFactor":1
 			}
-		},
-		{
-			"alphaMode":"OPAQUE",
-			"doubleSided":false,
-			"emissiveFactor":[
-				0,
-				0,
-				0
-			],
-			"extras":{},
-			"name":"walls",
-			"normalTexture":{
-				"index":0,
-				"scale":1
-			},
-			"occlusionTexture":{
-				"index":1
-			},
-			"pbrMetallicRoughness":{
-				"baseColorFactor":[
-					1,
-					1,
-					1,
-					1
-				],
-				"baseColorTexture":{
-					"index":2
-				},
-				"metallicFactor":0,
-				"metallicRoughnessTexture":{
-					"index":1
-				},
-				"roughnessFactor":1
-			}
-		},
-		{
-			"alphaMode":"OPAQUE",
-			"doubleSided":false,
-			"emissiveFactor":[
-				0,
-				0,
-				0
-			],
-			"extras":{},
-			"name":"roof",
-			"pbrMetallicRoughness":{
-				"baseColorFactor":[
-					1,
-					1,
-					1,
-					1
-				],
-				"metallicFactor":0.30000001192092896,
-				"roughnessFactor":0.6000000238418579
-			}
 		}
 	],
 	"meshes":[
@@ -394,31 +324,6 @@
 					},
 					"indices":24,
 					"material":4
-				}
-			]
-		},
-		{
-			"name":"kcxo_galaxy_connector",
-			"primitives":[
-				{
-					"attributes":{
-						"COLOR_0":45,
-						"POSITION":46,
-						"NORMAL":47,
-						"TEXCOORD_0":48
-					},
-					"indices":49,
-					"material":5
-				},
-				{
-					"attributes":{
-						"COLOR_0":50,
-						"POSITION":51,
-						"NORMAL":52,
-						"TEXCOORD_0":53
-					},
-					"indices":54,
-					"material":6
 				}
 			]
 		}
@@ -906,88 +811,6 @@
 			"componentType":5126,
 			"count":24,
 			"type":"VEC2"
-		},
-		{
-			"bufferView":45,
-			"componentType":5123,
-			"count":16,
-			"normalized":true,
-			"type":"VEC4"
-		},
-		{
-			"bufferView":46,
-			"componentType":5126,
-			"count":16,
-			"max":[
-				11,
-				10,
-				-165.6999969482422
-			],
-			"min":[
-				-36,
-				0,
-				-175.89999389648438
-			],
-			"type":"VEC3"
-		},
-		{
-			"bufferView":47,
-			"componentType":5126,
-			"count":16,
-			"type":"VEC3"
-		},
-		{
-			"bufferView":48,
-			"componentType":5126,
-			"count":16,
-			"type":"VEC2"
-		},
-		{
-			"bufferView":49,
-			"componentType":5123,
-			"count":24,
-			"type":"SCALAR"
-		},
-		{
-			"bufferView":50,
-			"componentType":5123,
-			"count":8,
-			"normalized":true,
-			"type":"VEC4"
-		},
-		{
-			"bufferView":51,
-			"componentType":5126,
-			"count":8,
-			"max":[
-				11,
-				10,
-				-165.6999969482422
-			],
-			"min":[
-				-36,
-				0,
-				-175.89999389648438
-			],
-			"type":"VEC3"
-		},
-		{
-			"bufferView":52,
-			"componentType":5126,
-			"count":8,
-			"type":"VEC3"
-		},
-		{
-			"bufferView":53,
-			"componentType":5126,
-			"count":8,
-			"type":"VEC2"
-		},
-		{
-			"bufferView":54,
-			"componentType":5123,
-			"count":12,
-			"type":"SCALAR"
 		}
 	],
 	"bufferViews":[
@@ -1260,66 +1083,6 @@
 			"byteLength":192,
 			"byteOffset":1198852,
 			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":128,
-			"byteOffset":1199044,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":192,
-			"byteOffset":1199172,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":192,
-			"byteOffset":1199364,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":128,
-			"byteOffset":1199556,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":48,
-			"byteOffset":1199684,
-			"target":34963
-		},
-		{
-			"buffer":0,
-			"byteLength":64,
-			"byteOffset":1199732,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":96,
-			"byteOffset":1199796,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":96,
-			"byteOffset":1199892,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":64,
-			"byteOffset":1199988,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":24,
-			"byteOffset":1200052,
-			"target":34963
 		}
 	],
 	"samplers":[
@@ -1330,7 +1093,7 @@
 	],
 	"buffers":[
 		{
-			"byteLength":1200076,
+			"byteLength":1199044,
 			"uri":"kcxo_galaxy_fbo_hangar_LOD00.bin"
 		}
 	]

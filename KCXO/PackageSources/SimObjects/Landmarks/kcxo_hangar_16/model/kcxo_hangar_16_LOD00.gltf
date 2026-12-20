@@ -11,14 +11,15 @@
  "extensionsUsed": [
   "ASOBO_normal_map_convention",
   "ASOBO_unique_id",
-  "ASOBO_material_flip_back_face"
+  "ASOBO_material_flip_back_face",
+  "ASOBO_street_light"
  ],
  "scene": 0,
  "scenes": [
   {
    "name": "Scene",
    "nodes": [
-    6
+    19
    ]
   }
  ],
@@ -91,6 +92,500 @@
   {
    "extensions": {
     "ASOBO_unique_id": {
+     "id": "h16_lt_door_0"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.8799999952316284,
+      0.7200000286102295
+     ],
+     "intensity": 15000,
+     "day_night_cycle": true,
+     "cone_angle": 120,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_door_0",
+   "rotation": [
+    -0.6743797659873962,
+    0.21263107657432556,
+    0.21263110637664795,
+    -0.6743797063827515
+   ],
+   "translation": [
+    -32.900001525878906,
+    12.199999809265137,
+    -4
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
+     "id": "h16_lt_door_1"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.8799999952316284,
+      0.7200000286102295
+     ],
+     "intensity": 15000,
+     "day_night_cycle": true,
+     "cone_angle": 120,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_door_1",
+   "rotation": [
+    -0.6743797659873962,
+    0.21263107657432556,
+    0.21263110637664795,
+    -0.6743797063827515
+   ],
+   "translation": [
+    -32.900001525878906,
+    12.199999809265137,
+    -13
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
+     "id": "h16_lt_door_2"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.8799999952316284,
+      0.7200000286102295
+     ],
+     "intensity": 15000,
+     "day_night_cycle": true,
+     "cone_angle": 120,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_door_2",
+   "rotation": [
+    -0.6743797659873962,
+    0.21263107657432556,
+    0.21263110637664795,
+    -0.6743797063827515
+   ],
+   "translation": [
+    -32.900001525878906,
+    12.199999809265137,
+    -22
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
+     "id": "h16_lt_door_3"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.8799999952316284,
+      0.7200000286102295
+     ],
+     "intensity": 15000,
+     "day_night_cycle": true,
+     "cone_angle": 120,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_door_3",
+   "rotation": [
+    -0.6743797659873962,
+    0.21263107657432556,
+    0.21263110637664795,
+    -0.6743797063827515
+   ],
+   "translation": [
+    -32.900001525878906,
+    12.199999809265137,
+    -31
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
+     "id": "h16_lt_door_4"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.8799999952316284,
+      0.7200000286102295
+     ],
+     "intensity": 15000,
+     "day_night_cycle": true,
+     "cone_angle": 120,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_door_4",
+   "rotation": [
+    -0.6743797659873962,
+    0.21263107657432556,
+    0.21263110637664795,
+    -0.6743797063827515
+   ],
+   "translation": [
+    -32.900001525878906,
+    12.199999809265137,
+    -40.5
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
+     "id": "h16_lt_in_0"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.9599999785423279,
+      0.8999999761581421
+     ],
+     "intensity": 12000,
+     "day_night_cycle": true,
+     "cone_angle": 140,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_in_0",
+   "rotation": [
+    -0.7071067690849304,
+    0,
+    0,
+    -0.70710688829422
+   ],
+   "translation": [
+    -24,
+    13,
+    -12
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
+     "id": "h16_lt_in_1"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.9599999785423279,
+      0.8999999761581421
+     ],
+     "intensity": 12000,
+     "day_night_cycle": true,
+     "cone_angle": 140,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_in_1",
+   "rotation": [
+    -0.7071067690849304,
+    0,
+    0,
+    -0.70710688829422
+   ],
+   "translation": [
+    -24,
+    13,
+    -31.399999618530273
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
+     "id": "h16_lt_in_2"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.9599999785423279,
+      0.8999999761581421
+     ],
+     "intensity": 12000,
+     "day_night_cycle": true,
+     "cone_angle": 140,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_in_2",
+   "rotation": [
+    -0.7071067690849304,
+    0,
+    0,
+    -0.70710688829422
+   ],
+   "translation": [
+    -8,
+    13,
+    -12
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
+     "id": "h16_lt_in_3"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.9599999785423279,
+      0.8999999761581421
+     ],
+     "intensity": 12000,
+     "day_night_cycle": true,
+     "cone_angle": 140,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_in_3",
+   "rotation": [
+    -0.7071067690849304,
+    0,
+    0,
+    -0.70710688829422
+   ],
+   "translation": [
+    -8,
+    13,
+    -31.399999618530273
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
+     "id": "h16_lt_in_4"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.9599999785423279,
+      0.8999999761581421
+     ],
+     "intensity": 12000,
+     "day_night_cycle": true,
+     "cone_angle": 140,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_in_4",
+   "rotation": [
+    -0.7071067690849304,
+    0,
+    0,
+    -0.70710688829422
+   ],
+   "translation": [
+    8,
+    13,
+    -12
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
+     "id": "h16_lt_in_5"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.9599999785423279,
+      0.8999999761581421
+     ],
+     "intensity": 12000,
+     "day_night_cycle": true,
+     "cone_angle": 140,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_in_5",
+   "rotation": [
+    -0.7071067690849304,
+    0,
+    0,
+    -0.70710688829422
+   ],
+   "translation": [
+    8,
+    13,
+    -31.399999618530273
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
+     "id": "h16_lt_in_6"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.9599999785423279,
+      0.8999999761581421
+     ],
+     "intensity": 12000,
+     "day_night_cycle": true,
+     "cone_angle": 140,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_in_6",
+   "rotation": [
+    -0.7071067690849304,
+    0,
+    0,
+    -0.70710688829422
+   ],
+   "translation": [
+    24,
+    13,
+    -12
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
+     "id": "h16_lt_in_7"
+    },
+    "ASOBO_street_light": {
+     "color": [
+      1,
+      0.9599999785423279,
+      0.8999999761581421
+     ],
+     "intensity": 12000,
+     "day_night_cycle": true,
+     "cone_angle": 140,
+     "has_symmetry": false,
+     "flash_frequency": 0,
+     "flash_duration": 0.20000000298023224,
+     "flash_phase": 0,
+     "rotation_phase": 0,
+     "rotation_speed": 0,
+     "random_phase": true,
+     "flare_enabled": false,
+     "flare_only": false
+    }
+   },
+   "name": "h16_lt_in_7",
+   "rotation": [
+    -0.7071067690849304,
+    0,
+    0,
+    -0.70710688829422
+   ],
+   "translation": [
+    24,
+    13,
+    -31.399999618530273
+   ]
+  },
+  {
+   "extensions": {
+    "ASOBO_unique_id": {
      "id": "kcxo_hangar_16_interior"
     }
    },
@@ -104,7 +599,20 @@
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
    ],
    "extensions": {
     "ASOBO_unique_id": {

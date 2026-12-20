@@ -1,5 +1,11 @@
 <?xml version="1.0"?>
 <FSData version="9.0">
+	<SceneryObject displayName="kcxo_hangar_12" groupIndex="18" lat="30.35575869999999" lon="-95.42074090000000" alt="0.00000000000000" pitch="0.000758" bank="-0.000758" heading="18.267232" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<SimObject containerTitle="KCXO_Hangar_12" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_hangar_16" groupIndex="14" lat="30.35468413317096" lon="-95.42008309568409" alt="0.00000000000000" pitch="-0.000690" bank="-0.000690" heading="-74.059236" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<SimObject containerTitle="KCXO_Hangar_16" scale="1.000000"/>
+	</SceneryObject>
 	<SceneryObject displayName="kcxo_hangar_01" groupIndex="17" lat="30.35561435000000" lon="-95.42259175000000" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="124.870000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{F7DB814B-90F3-4DA4-85AD-98C24AFED615}" scale="1.000000"/>
 	</SceneryObject>
@@ -33,9 +39,6 @@
 	<SceneryObject displayName="kcxo_hangar_11" groupIndex="25" lat="30.35793640000000" lon="-95.42098305000000" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="-128.960000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{E04E4388-6521-4BE3-A36B-C76419A516E6}" scale="1.000000"/>
 	</SceneryObject>
-	<SceneryObject displayName="kcxo_hangar_12" groupIndex="18" lat="30.35575869999999" lon="-95.42074090000000" alt="0.00000000000000" pitch="0.000758" bank="-0.000758" heading="18.267232" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
-		<SimObject containerTitle="KCXO_Hangar_12" scale="1.000000"/>
-	</SceneryObject>
 	<SceneryObject displayName="kcxo_hangar_13" groupIndex="13" lat="30.35425590000000" lon="-95.41879204999999" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="-162.590000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{A4FEF170-8FBB-4442-88BA-DE0A3CA673DE}" scale="1.000000"/>
 	</SceneryObject>
@@ -44,9 +47,6 @@
 	</SceneryObject>
 	<SceneryObject displayName="kcxo_hangar_15" groupIndex="11" lat="30.35407915000000" lon="-95.41820260000000" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="-162.990000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{03F2B154-881D-4AE9-839B-CC15D1600F7F}" scale="1.000000"/>
-	</SceneryObject>
-	<SceneryObject displayName="kcxo_hangar_16" groupIndex="14" lat="30.35468413317096" lon="-95.42008309568409" alt="0.00000000000000" pitch="-0.000690" bank="-0.000690" heading="-74.059236" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
-		<SimObject containerTitle="KCXO_Hangar_16" scale="1.000000"/>
 	</SceneryObject>
 	<SceneryObject displayName="kcxo_hangar_17" groupIndex="10" lat="30.35262266000000" lon="-95.41967332999999" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="-162.610000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{4CEE8E23-824F-422B-B631-55F9C4581ABB}" scale="1.000000"/>
@@ -1326,7 +1326,7 @@
 		<TaxiwayPath parentGroupID="1" groupIndex="1234" type="TAXI" surface="{B008C78F-E00D-4776-9AFB-3842E7C0D02F}" centerLine="TRUE" start="330" end="331" width="10.700000" weightLimit="0" name="7" drawSurface="TRUE" drawDetail="TRUE" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE"/>
 		<TaxiwayPath parentGroupID="1" groupIndex="1235" type="TAXI" surface="{B008C78F-E00D-4776-9AFB-3842E7C0D02F}" centerLine="TRUE" start="331" end="332" width="10.700000" weightLimit="0" name="7" drawSurface="TRUE" drawDetail="TRUE" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE"/>
 		<TaxiwayPath parentGroupID="1" groupIndex="1236" type="TAXI" surface="{B008C78F-E00D-4776-9AFB-3842E7C0D02F}" centerLine="TRUE" leftEdgeLighted="TRUE" rightEdgeLighted="TRUE" start="39" end="334" width="15.200000" weightLimit="0" name="7" drawSurface="TRUE" drawDetail="TRUE" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE"/>
-		<TaxiwayPath parentGroupID="1" groupIndex="1237" type="TAXI" surface="{B008C78F-E00D-4776-9AFB-3842E7C0D02F}" centerLine="TRUE" leftEdgeLighted="TRUE" rightEdgeLighted="TRUE" start="48" end="335" width="15.200000" weightLimit="0" name="7" drawSurface="TRUE" drawDetail="TRUE" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE"/>
+		<TaxiwayPath parentGroupID="1" groupIndex="1237" type="TAXI" surface="{B008C78F-E00D-4776-9AFB-3842E7C0D02F}" centerLine="TRUE" leftEdgeLighted="TRUE" rightEdgeLighted="TRUE" start="48" end="335" width="15.200000" weightLimit="0" name="7" drawSurface="FALSE" drawDetail="TRUE" groundMerging="FALSE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE"/>
 		<TaxiwayPath parentGroupID="1" groupIndex="1238" type="TAXI" surface="{B008C78F-E00D-4776-9AFB-3842E7C0D02F}" centerLine="TRUE" leftEdgeLighted="TRUE" rightEdgeLighted="TRUE" start="35" end="345" width="15.200000" weightLimit="0" name="7" drawSurface="TRUE" drawDetail="TRUE" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE"/>
 		<TaxiwayPath parentGroupID="1" groupIndex="1239" type="TAXI" surface="{B008C78F-E00D-4776-9AFB-3842E7C0D02F}" centerLine="TRUE" start="329" end="363" width="10.700000" weightLimit="0" name="7" drawSurface="FALSE" drawDetail="TRUE" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE"/>
 		<TaxiwayPath parentGroupID="1" groupIndex="1240" type="TAXI" surface="{B008C78F-E00D-4776-9AFB-3842E7C0D02F}" centerLine="TRUE" leftEdgeLighted="TRUE" rightEdgeLighted="TRUE" start="49" end="110" width="15.200000" weightLimit="0" name="7" drawSurface="TRUE" drawDetail="TRUE" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE"/>
@@ -1376,7 +1376,7 @@
 		<TaxiwayPath parentGroupID="1" groupIndex="1284" type="TAXI" surface="{B008C78F-E00D-4776-9AFB-3842E7C0D02F}" centerLine="TRUE" start="195" end="179" width="10.700000" weightLimit="0" name="10" drawSurface="TRUE" drawDetail="TRUE" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE"/>
 		<TaxiwayPath parentGroupID="1" groupIndex="1285" type="TAXI" surface="{B008C78F-E00D-4776-9AFB-3842E7C0D02F}" centerLine="TRUE" start="139" end="195" width="10.700000" weightLimit="0" name="10" drawSurface="FALSE" drawDetail="TRUE" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE"/>
 		<Runway parentGroupID="1" lat="30.35218507000000" lon="-95.41713917000000" alt="69.84000000000000" heading="17.09099960327148" length="1524.00000000000000" width="30.50000000000000" patternAltitude="304.79998779296875" surface="{1F94370E-E0C7-4953-B3A2-DE44313DE070}" transparent="FALSE" number="01" designator="NONE" primaryLanding="TRUE" primaryTakeoff="TRUE" primaryPattern="LEFT" secondaryLanding="TRUE" secondaryTakeoff="TRUE" secondaryPattern="LEFT" primaryMarkingBias="0.00000000000000" secondaryMarkingBias="0.00000000000000" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">
-			<Markings edges="TRUE" threshold="TRUE" alternateThreshold="FALSE" fixedDistance="TRUE" alternateFixedDistance="FALSE" touchdown="FALSE" alternateTouchdown="FALSE" dashes="TRUE" ident="TRUE" leadingZeroIdent="FALSE" precision="FALSE" alternatePrecision="FALSE" edgePavement="FALSE" singleEnd="FALSE" primaryClosed="FALSE" secondaryClosed="FALSE" primaryStol="FALSE" secondaryStol="FALSE" noThresholdEndArrows="FALSE"/>
+			<Markings edges="FALSE" threshold="TRUE" alternateThreshold="FALSE" fixedDistance="TRUE" alternateFixedDistance="FALSE" touchdown="FALSE" alternateTouchdown="FALSE" dashes="TRUE" ident="TRUE" leadingZeroIdent="FALSE" precision="FALSE" alternatePrecision="FALSE" edgePavement="FALSE" singleEnd="FALSE" primaryClosed="FALSE" secondaryClosed="FALSE" primaryStol="FALSE" secondaryStol="FALSE" noThresholdEndArrows="FALSE"/>
 			<Lights center="NONE" edge="MEDIUM"/>
 			<Vasi end="PRIMARY" side="LEFT" type="PAPI2" biasX="12.000000" biasZ="250.000000" spacing="9.000000" pitch="3.150000"/>
 			<Vasi end="SECONDARY" side="LEFT" type="PAPI2" biasX="12.000000" biasZ="250.000000" spacing="9.000000" pitch="3.000000"/>
@@ -1388,7 +1388,7 @@
 			<Lights center="NONE" edge="HIGH"/>
 			<ApproachLights end="PRIMARY" system="MALSR" strobes="5" endLights="TRUE" touchdown="FALSE" snapToGround="FALSE" reil="FALSE" offset="30.480000" spacing="30.480000" slope="0.000000"/>
 			<ApproachLights end="SECONDARY" system="NONE" strobes="0" endLights="TRUE" touchdown="FALSE" snapToGround="FALSE" reil="TRUE" offset="30.480000" spacing="30.480000" slope="0.000000"/>
-			<Vasi end="PRIMARY" side="LEFT" type="PAPI4" biasX="15.000000" biasZ="300.000000" spacing="9.000000" pitch="3.000000"/>
+			<Vasi end="PRIMARY" side="LEFT" type="PAPI4" biasX="35.598560" biasZ="857.892822" spacing="9.000000" pitch="3.000000"/>
 			<Vasi end="SECONDARY" side="LEFT" type="PAPI2" biasX="15.000000" biasZ="300.000000" spacing="9.000000" pitch="3.000000"/>
 			<Ils lat="30.34479400000000" lon="-95.40625100000000" alt="73.50000000000000" end="PRIMARY" range="50004.00000000000000" ident="ICXO" magvar="357.500000" heading="145.61300659179688" frequency="108.69999999999999" width="3.290000" name="ILS RWY 14" backCourse="FALSE">
 				<Dme lat="30.34438300000000" lon="-95.40695500000000" alt="73.50000000000000" range="50004.00000000000000"/>
@@ -1399,7 +1399,7 @@
 		</Runway>
 		<Helipad parentGroupID="1" groupIndex="6" type="H" lat="30.34527417342359" lon="-95.40954079892229" alt="73.49949841689649" heading="144.840317" length="12.000000" width="12.000000" surface="CONCRETE" closed="FALSE" transparent="FALSE" excludeVegetationAround="0" excludeBuildings="FALSE"/>
 		<Helipad parentGroupID="1" groupIndex="7" type="H" lat="30.34537030022654" lon="-95.40939055696096" alt="73.50000983476639" heading="147.929672" length="12.000000" width="12.000000" surface="CONCRETE" closed="FALSE" transparent="FALSE" excludeVegetationAround="0" excludeBuildings="FALSE"/>
-		<Tower parentGroupID="1" groupIndex="1" lat="30.35496965098400" lon="-95.41845540363111" alt="70.69848457017103">
+		<Tower parentGroupID="1" groupIndex="1" lat="30.35496965098400" lon="-95.41845540363111" alt="70.70009289987473">
 			<SceneryObject displayName="kcxo_tower" lat="30.35496965098400" lon="-95.41845540363111" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 				<LibraryObject name="{792A3D4D-387E-4348-A75B-3F68C326D3FB}" scale="1.000000"/>
 				<AttachedObject attachpointName="" pitch="0.000000" bank="0.000000" heading="0.000000">
@@ -1697,7 +1697,145 @@
 			<Fuel type="100" availability="YES"/>
 			<Fuel type="JETA" availability="YES"/>
 		</Services>
-		<DeleteAirport deleteAllApproaches="FALSE" deleteAllApronLights="TRUE" deleteAllAprons="TRUE" deleteAllFrequencies="TRUE" deleteAllHelipads="FALSE" deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllTaxiways="TRUE" deleteAllVectorPlacement="FALSE" deleteAllBoundaryFences="FALSE" deleteAllJetways="FALSE" deleteAllControlTowers="TRUE" deleteAllDepartures="FALSE" deleteAllArrivals="FALSE" deleteAllPaintedElements="FALSE" deleteAllLightSupports="FALSE" deleteAllTaxiwaySigns="FALSE" deleteAllILSs="FALSE" deleteAllTerminalWaypoints="FALSE" deleteAllTerminalNDBs="FALSE" deleteAllProjectedMeshes="FALSE" deleteAllGLSs="FALSE"/>
+		<DeleteAirport deleteAllApproaches="FALSE" deleteAllApronLights="TRUE" deleteAllAprons="TRUE" deleteAllFrequencies="TRUE" deleteAllHelipads="TRUE" deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllTaxiways="TRUE" deleteAllVectorPlacement="FALSE" deleteAllBoundaryFences="FALSE" deleteAllJetways="FALSE" deleteAllControlTowers="TRUE" deleteAllDepartures="FALSE" deleteAllArrivals="FALSE" deleteAllPaintedElements="TRUE" deleteAllLightSupports="FALSE" deleteAllTaxiwaySigns="FALSE" deleteAllILSs="FALSE" deleteAllTerminalWaypoints="FALSE" deleteAllTerminalNDBs="FALSE" deleteAllProjectedMeshes="TRUE" deleteAllGLSs="FALSE"/>
 	</Airport>
+	<SceneryObject displayName="kcxo_apron_light_01" lat="30.34714250387254" lon="-95.41220784596068" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="3.780000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_02" lat="30.34794163819470" lon="-95.41197370924009" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="83.200000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_03" lat="30.34745311304245" lon="-95.41125856728814" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="184.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_04" lat="30.34707270007858" lon="-95.41068494974994" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="235.660000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_05" lat="30.34654931886764" lon="-95.41027340374299" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="235.660000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_06" lat="30.34602593765671" lon="-95.40986185773603" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="235.660000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_07" lat="30.34587898986797" lon="-95.40932326816038" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="145.500000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_08" lat="30.34523880544639" lon="-95.40999034808297" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="293.820000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_09" lat="30.34482231398600" lon="-95.41007344535318" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="329.170000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_10" lat="30.34454282057299" lon="-95.41077711477591" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="171.810000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_11" lat="30.34515099408073" lon="-95.41152533692485" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="56.650000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_12" lat="30.34568045174059" lon="-95.41192645204596" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="56.650000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_13" lat="30.34620990940045" lon="-95.41232756716707" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="56.650000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_14" lat="30.34672294581412" lon="-95.41205040951824" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="145.550000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_15" lat="30.34731690045299" lon="-95.42490753044665" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="183.680000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_16" lat="30.34727689575087" lon="-95.42419072052977" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="183.680000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_17" lat="30.34775087754183" lon="-95.42403313703953" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="102.960000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_18" lat="30.34741703419337" lon="-95.42369958212755" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="272.570000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_19" lat="30.34707114008547" lon="-95.42331481915458" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="272.290000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_20" lat="30.34582456108370" lon="-95.42340226683791" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="273.790000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_21" lat="30.34520192126825" lon="-95.42344977395128" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="273.790000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_22" lat="30.34457928145279" lon="-95.42349728106466" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="273.790000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_23" lat="30.34459690035454" lon="-95.42495930536172" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="3.090000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_24" lat="30.34473484646561" lon="-95.42563052353970" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="93.660000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_25" lat="30.34535757760729" lon="-95.42558462990324" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="93.660000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_26" lat="30.34598030874896" lon="-95.42553873626680" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="93.660000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_27" lat="30.34660303989063" lon="-95.42549284263035" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="93.660000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_28" lat="30.34722577103231" lon="-95.42544694899391" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="93.660000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_29" lat="30.34799996490406" lon="-95.41516546817986" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="78.950000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_30" lat="30.34811694039509" lon="-95.41444229379707" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="183.840000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_31" lat="30.34807402701320" lon="-95.41370543867940" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="183.840000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_32" lat="30.34800357457078" lon="-95.41303227353231" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="79.140000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_33" lat="30.34732940497521" lon="-95.41514286534546" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="3.860000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_34" lat="30.34780836067949" lon="-95.42161753609264" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="94.060000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_35" lat="30.34835782883881" lon="-95.42240762529276" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="2.590000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_36" lat="30.34881248932362" lon="-95.42342039978101" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="93.430000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_37" lat="30.34938655483425" lon="-95.42321989687812" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="185.150000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_38" lat="30.34902048864509" lon="-95.42289662925189" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="274.320000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_39" lat="30.35226059325495" lon="-95.42016157741844" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="106.830000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_40" lat="30.35348574512730" lon="-95.41962108568198" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="196.900000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_41" lat="30.35406236681311" lon="-95.42022305253595" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="17.400000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_42" lat="30.35603690938658" lon="-95.41940611372887" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="197.670000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_43" lat="30.35494199593984" lon="-95.41947486441862" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="287.740000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_44" lat="30.35628503435487" lon="-95.42283572896233" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="124.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_45" lat="30.35713022338719" lon="-95.42212789648558" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="126.910000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_apron_light_46" lat="30.35740145398401" lon="-95.42147139963177" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="217.470000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
+	</SceneryObject>
 </FSData>
 

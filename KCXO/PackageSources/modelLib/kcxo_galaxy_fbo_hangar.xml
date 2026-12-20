@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{07b031b6-6e57-43c6-9aee-cfc7ecbb4f5a}" version="1.1">
+	<LODS>
+		<LOD minSize="0.0" ModelFile="kcxo_galaxy_fbo_hangar_LOD00.gltf"/>
+	</LODS>
+</ModelInfo>

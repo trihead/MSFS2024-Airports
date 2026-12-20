@@ -150,6 +150,12 @@
 	<SceneryObject displayName="kcxo_apron_light_46" groupIndex="5" lat="30.35740145398401" lon="-95.42147139963177" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="-142.530000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{277B9996-A1F4-4CA9-84CF-45B20FED649A}" scale="1.000000"/>
 	</SceneryObject>
+	<SceneryObject displayName="kcxo_galaxy_fbo_hangar" groupIndex="79" lat="30.34545775095254" lon="-95.41109120315254" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="145.613000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<SimObject containerTitle="KCXO_Galaxy_Hangar" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_galaxy_fbo_office" groupIndex="78" lat="30.34530006922896" lon="-95.41041910797969" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="145.613000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{9848FBE3-93B4-4E1D-8AE6-2628151F6935}" scale="1.000000"/>
+	</SceneryObject>
 	<SceneryObject displayName="kcxo_hangar_01" groupIndex="67" lat="30.35561435000000" lon="-95.42259175000000" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="124.870000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{F7DB814B-90F3-4DA4-85AD-98C24AFED615}" scale="1.000000"/>
 	</SceneryObject>
@@ -267,12 +273,6 @@
 		<Vertex lat="30.34366188141076" lon="-95.41080710916336"/>
 	</Polygon>
 	<ExclusionRectangle groupIndex="1" latitudeMinimum="30.35252286357789" latitudeMaximum="30.35281079909577" longitudeMinimum="-95.41994205973279" longitudeMaximum="-95.41960895453212" excludeAllObjects="TRUE"/>
-	<SceneryObject displayName="kcxo_galaxy_fbo_office" groupIndex="1299" lat="30.34456777" lon="-95.41127930" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="145.613000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
-		<LibraryObject name="{9848FBE3-93B4-4E1D-8AE6-2628151F6935}" scale="1.000000"/>
-	</SceneryObject>
-	<SceneryObject displayName="kcxo_galaxy_fbo_hangar" groupIndex="1300" lat="30.34538779" lon="-95.41202339" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="145.613000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
-		<LibraryObject name="{07B031B6-6E57-43C6-9AEE-CFC7ECBB4F5A}" scale="1.000000"/>
-	</SceneryObject>
 	<Airport groupIndex="77" groupID="1" groupGenerated="FALSE" region="K4" country="United States" state="Texas" city="Conroe" name="Conroe-North Houston Regional" ident="KCXO" lat="30.35339550000000" lon="-95.41508190000000" alt="74.61000000000000" magvar="357.500000" trafficScalar="0.700000" airportTestRadius="5000.00000000000000" applyFlatten="FALSE" isOnTIN="FALSE" tinColorCorrection="TRUE">
 		<AirportArchetype/>
 		<TaxiwayPoint parentGroupID="1" groupIndex="8" index="0" type="NORMAL" orientation="FORWARD" lat="30.34841980000000" lon="-95.41593680000000"/>
@@ -1595,7 +1595,7 @@
 		</Runway>
 		<Helipad parentGroupID="1" groupIndex="6" type="H" lat="30.34527417342359" lon="-95.40954079892229" alt="73.49949841689649" heading="144.840317" length="12.000000" width="12.000000" surface="CONCRETE" closed="FALSE" transparent="FALSE" excludeVegetationAround="0" excludeBuildings="FALSE"/>
 		<Helipad parentGroupID="1" groupIndex="7" type="H" lat="30.34537030022654" lon="-95.40939055696096" alt="73.50000983476639" heading="147.929672" length="12.000000" width="12.000000" surface="CONCRETE" closed="FALSE" transparent="FALSE" excludeVegetationAround="0" excludeBuildings="FALSE"/>
-		<Tower parentGroupID="1" groupIndex="1" lat="30.35496965098400" lon="-95.41845540363111" alt="70.69455472356059">
+		<Tower parentGroupID="1" groupIndex="1" lat="30.35496965098400" lon="-95.41845540363111" alt="70.70651879529970">
 			<SceneryObject displayName="kcxo_tower" lat="30.35496965098400" lon="-95.41845540363111" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 				<LibraryObject name="{792A3D4D-387E-4348-A75B-3F68C326D3FB}" scale="1.000000"/>
 				<AttachedObject attachpointName="" pitch="0.000000" bank="0.000000" heading="0.000000">

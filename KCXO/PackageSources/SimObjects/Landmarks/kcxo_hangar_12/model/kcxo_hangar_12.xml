@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{b038222a-052d-4bc0-8bc5-f54cfb6ba9a5}" version="1.1">
+	<LODS>
+		<LOD minSize="20.0" ModelFile="kcxo_hangar_12_LOD00.gltf"/>
+		<LOD minSize="6.0" ModelFile="kcxo_hangar_12_LOD01.gltf"/>
+		<LOD minSize="0.0" ModelFile="kcxo_hangar_12_LOD02.gltf"/>
+	</LODS>
+	<Behaviors>
+		<!-- Doors open between 07:00 and 19:00 sim local time (frame 0 = closed, 100 = open). -->
+		<Component ID="kcxo_hangar_12_doors">
+			<Animation Name="kcxo_h12_doors" Guid="{0f3c9a52-6d1e-4b7a-9c2e-5a1d8e4f7b21}" Length="100" Type="Sim" TypeParam="AutoPlay">
+				<Parameter>
+					<Code>(E:LOCAL TIME, seconds) 25200 &gt; (E:LOCAL TIME, seconds) 68400 &lt; and 100 *</Code>
+					<Lag>8</Lag>
+				</Parameter>
+			</Animation>
+		</Component>
+	</Behaviors>
+</ModelInfo>

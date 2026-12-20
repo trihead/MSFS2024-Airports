@@ -34,7 +34,9 @@
 				12,
 				13,
 				14,
-				15
+				15,
+				16,
+				17
 			]
 		}
 	],
@@ -603,6 +605,82 @@
 				47,
 				9.971320152282715,
 				-20
+			]
+		},
+		{
+			"extensions":{
+				"ASOBO_unique_id":{
+					"id":"of_bcn_1"
+				},
+				"ASOBO_street_light":{
+					"color":[
+						1,
+						0,
+						0
+					],
+					"intensity":3000,
+					"day_night_cycle":true,
+					"cone_angle":360,
+					"has_symmetry":false,
+					"flash_frequency":0.6700000166893005,
+					"flash_duration":0.5,
+					"flash_phase":0,
+					"rotation_phase":0,
+					"rotation_speed":0,
+					"random_phase":true,
+					"flare_enabled":true,
+					"flare_only":false
+				}
+			},
+			"name":"of_bcn_1",
+			"rotation":[
+				-0.7071067690849304,
+				0,
+				0,
+				-0.70710688829422
+			],
+			"translation":[
+				-2.799999952316284,
+				18.700000762939453,
+				20.5
+			]
+		},
+		{
+			"extensions":{
+				"ASOBO_unique_id":{
+					"id":"of_bcn_2"
+				},
+				"ASOBO_street_light":{
+					"color":[
+						1,
+						0,
+						0
+					],
+					"intensity":3000,
+					"day_night_cycle":true,
+					"cone_angle":360,
+					"has_symmetry":false,
+					"flash_frequency":0.6700000166893005,
+					"flash_duration":0.5,
+					"flash_phase":0,
+					"rotation_phase":0,
+					"rotation_speed":0,
+					"random_phase":true,
+					"flare_enabled":true,
+					"flare_only":false
+				}
+			},
+			"name":"of_bcn_2",
+			"rotation":[
+				-0.7071067690849304,
+				0,
+				0,
+				-0.70710688829422
+			],
+			"translation":[
+				-38.599998474121094,
+				18.700000762939453,
+				24.5
 			]
 		}
 	],

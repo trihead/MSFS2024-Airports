@@ -19,7 +19,7 @@
 		{
 			"name": "Scene",
 			"nodes": [
-				26
+				28
 			]
 		}
 	],
@@ -41,6 +41,82 @@
 				0,
 				4,
 				0
+			]
+		},
+		{
+			"extensions": {
+				"ASOBO_unique_id": {
+					"id": "gx_bcn_1"
+				},
+				"ASOBO_street_light": {
+					"color": [
+						1,
+						0,
+						0
+					],
+					"intensity": 3000,
+					"day_night_cycle": true,
+					"cone_angle": 360,
+					"has_symmetry": false,
+					"flash_frequency": 0.6700000166893005,
+					"flash_duration": 0.5,
+					"flash_phase": 0,
+					"rotation_phase": 0,
+					"rotation_speed": 0,
+					"random_phase": true,
+					"flare_enabled": true,
+					"flare_only": false
+				}
+			},
+			"name": "gx_bcn_1",
+			"rotation": [
+				-0.7071067690849304,
+				0,
+				0,
+				-0.70710688829422
+			],
+			"translation": [
+				0.4289388656616211,
+				18.299999237060547,
+				7.698677062988281
+			]
+		},
+		{
+			"extensions": {
+				"ASOBO_unique_id": {
+					"id": "gx_bcn_2"
+				},
+				"ASOBO_street_light": {
+					"color": [
+						1,
+						0,
+						0
+					],
+					"intensity": 3000,
+					"day_night_cycle": true,
+					"cone_angle": 360,
+					"has_symmetry": false,
+					"flash_frequency": 0.6700000166893005,
+					"flash_duration": 0.5,
+					"flash_phase": 0,
+					"rotation_phase": 0,
+					"rotation_speed": 0,
+					"random_phase": true,
+					"flare_enabled": true,
+					"flare_only": false
+				}
+			},
+			"name": "gx_bcn_2",
+			"rotation": [
+				-0.7071067690849304,
+				0,
+				0,
+				-0.70710688829422
+			],
+			"translation": [
+				0.4289388656616211,
+				18.299999237060547,
+				-107.7013168334961
 			]
 		},
 		{
@@ -713,7 +789,9 @@
 				22,
 				23,
 				24,
-				25
+				25,
+				26,
+				27
 			],
 			"extensions": {
 				"ASOBO_unique_id": {
@@ -730,28 +808,28 @@
 				{
 					"sampler": 0,
 					"target": {
-						"node": 2,
+						"node": 4,
 						"path": "translation"
 					}
 				},
 				{
 					"sampler": 1,
 					"target": {
-						"node": 3,
+						"node": 5,
 						"path": "translation"
 					}
 				},
 				{
 					"sampler": 2,
 					"target": {
-						"node": 5,
+						"node": 7,
 						"path": "translation"
 					}
 				},
 				{
 					"sampler": 3,
 					"target": {
-						"node": 6,
+						"node": 8,
 						"path": "translation"
 					}
 				}

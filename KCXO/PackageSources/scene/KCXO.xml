@@ -1586,7 +1586,7 @@
 			<ApproachLights end="SECONDARY" system="NONE" strobes="0" endLights="TRUE" touchdown="FALSE" snapToGround="FALSE" reil="TRUE" offset="30.480000" spacing="30.480000" slope="0.000000"/>
 			<Vasi end="PRIMARY" side="LEFT" type="PAPI4" biasX="35.578979" biasZ="857.525574" spacing="9.000000" pitch="3.000000"/>
 			<Vasi end="SECONDARY" side="LEFT" type="PAPI2" biasX="34.613441" biasZ="870.765198" spacing="9.000000" pitch="3.000000"/>
-			<Ils lat="30.34479400000000" lon="-95.40625100000000" alt="73.50000000000000" end="PRIMARY" range="50004.00000000000000" ident="ICXO" magvar="357.500000" heading="145.61300659179688" frequency="108.69999999999999" width="3.290000" name="ILS RWY 14" backCourse="FALSE">
+			<Ils lat="30.34344403284268" lon="-95.40512114367178" alt="73.50346686225384" end="PRIMARY" range="50004.00000000000000" ident="ICXO" magvar="357.500000" heading="143.11300659179688" frequency="108.69999999999999" width="3.290000" name="ILS RWY 14" backCourse="FALSE">
 				<Dme lat="30.34438300000000" lon="-95.40695500000000" alt="73.50000000000000" range="50004.00000000000000"/>
 				<GlideSlope lat="30.36129116000000" lon="-95.41779029999999" alt="71.66000000000000" pitch="3.000000" range="50004.00000000000000"/>
 			</Ils>

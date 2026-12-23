@@ -1,4 +1,4 @@
-# Adds the airport office to KCXO.xml, right after the last SceneryObject. Changes nothing else, and does
+# Adds the airport office to KCXO.xml, right after the last top-level SceneryObject. Changes nothing else, and does
 # nothing if the office is already there (so a position set by hand in the Scenery Editor is kept).
 #   python place_airport_office.py <KCXO.xml>
 import re, sys
@@ -19,8 +19,8 @@ block = nl.join([
     'altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">',
     f'\t\t<LibraryObject name="{GUID}" scale="1.000000"/>',
     '\t</SceneryObject>', ''])
-end = text.rindex("</SceneryObject>") + len("</SceneryObject>")
-end = text.index("\n", end) + 1
+# last top-level object (one tab): the tower model sits deeper, inside <Tower>, and must not be used
+end = [m.end() for m in re.finditer(r"^\t</SceneryObject>\r?\n", text, re.M)][-1]
 bom = b"\xef\xbb\xbf" if raw.startswith(b"\xef\xbb\xbf") else b""
 open(path, "wb").write(bom + (text[:end] + block + text[end:]).encode("utf-8"))
 print("placed with groupIndex", idx)

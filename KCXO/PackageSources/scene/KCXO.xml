@@ -1607,6 +1607,9 @@
 			<SceneryObject displayName="kcxo_tower" lat="30.35496965098400" lon="-95.41845540363111" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 				<LibraryObject name="{792A3D4D-387E-4348-A75B-3F68C326D3FB}" scale="1.000000"/>
 			</SceneryObject>
+	<SceneryObject displayName="kcxo_airport_office" groupIndex="82" lat="30.35334100000000" lon="-95.41848700000000" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="-72.600000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{2AF8932C-9102-4A2A-8C80-BC5895019AA8}" scale="1.000000"/>
+	</SceneryObject>
 		</Tower>
 		<Aprons>
 			<Apron parentGroupID="1" groupIndex="1310" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="FALSE" stretchUV="FALSE" flipUV="FALSE" priority="0" tiling="25.000000" heading="0.000000" falloff="-1.000000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">

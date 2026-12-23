@@ -171,8 +171,8 @@
 	<SceneryObject displayName="kcxo_hangar_03" groupIndex="71" lat="30.35640745000000" lon="-95.42210055000000" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="125.380000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{6768BA48-3272-4D53-B3C4-51EDCFEA200C}" scale="1.000000"/>
 	</SceneryObject>
-	<SceneryObject displayName="kcxo_hangar_04" groupIndex="73" lat="30.35685540000000" lon="-95.42179075000000" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="-142.230000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
-		<LibraryObject name="{77F3BDE5-C7A3-4831-9593-FD31AA754265}" scale="1.000000"/>
+	<SceneryObject displayName="kcxo_hangar_6a" groupIndex="73" lat="30.35686200000000" lon="-95.42180100000000" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="127.770000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{6D1E4B7A-3C52-4F0E-9A64-B1C06A10030A}" scale="1.000000"/>
 	</SceneryObject>
 	<SceneryObject displayName="kcxo_hangar_05" groupIndex="74" lat="30.35731730000000" lon="-95.42106980000000" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="-143.370000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{4134DEEC-5115-4621-9119-B5F1C63A8C10}" scale="1.000000"/>

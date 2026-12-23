@@ -9,7 +9,17 @@ NAME = "kcxo_hangar_6a"
 GUID = "{6d1e4b7a-3c52-4f0e-9a64-b1c06a10030a}"
 MINSIZE = (20, 6, 0)
 
-preset = bpy.context.scene.msfs_multi_exporter_settings_presets[0]
+presets = bpy.context.scene.msfs_multi_exporter_settings_presets
+if len(presets) == 0:                    # Blender's startup scene may have no saved preset
+    presets.add().name = "Default"
+preset = presets[0]
+# Same settings as the other KCXO hangars. use_selection keeps each LOD in its own file.
+for k, v in dict(enable_msfs_extension=True, export_lights=True, export_texture_dir='texture',
+                 export_keep_originals=True, use_selection=True, use_visible=False, export_yup=True,
+                 export_animations=False, use_unique_id=True, export_copyright='triHead LLC',
+                 export_apply=False, export_materials='EXPORT', export_normals=True,
+                 export_texcoords=True, generate_texturelib=False).items():
+    setattr(preset, k, v)
 msfs_export.Export.msfs_export_settings = preset
 for m in bpy.data.materials:             # flush the msfs_* values before the exporter reads them
     m.update_tag()

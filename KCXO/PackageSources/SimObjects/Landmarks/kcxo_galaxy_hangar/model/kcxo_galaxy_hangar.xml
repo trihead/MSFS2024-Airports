@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{ef32b271-d5d8-4f97-b021-8e134bc57e6f}" version="1.1">
+	<LODS>
+		<LOD minSize="0.0" ModelFile="kcxo_galaxy_hangar_LOD00.gltf"/>
+	</LODS>
+	<Behaviors>
+		<Include ModelBehaviorFile="Asobo\Misc\SimObjects.xml"/>
+		<!-- Galaxy FBO hangar (left, next to the office): sliding doors open 07:00-19:00 sim local time (frame 0 = closed, 100 = open). The right hangar's doors are fixed closed. -->
+		<Component ID="kcxo_galaxy_hangar_doors">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>kcxo_galaxy_doors</ANIM_NAME>
+				<ANIM_CODE>(E:LOCAL TIME, seconds) 25200 &gt; (E:LOCAL TIME, seconds) 68400 &lt; and 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>8</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+	</Behaviors>
+</ModelInfo>

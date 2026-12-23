@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{792a3d4d-387e-4348-a75b-3f68c326d3fb}" version="1.1">
+	<LODS>
+		<LOD minSize="0.0" ModelFile="kcxo_tower_LOD00.gltf"/>
+	</LODS>
+</ModelInfo>

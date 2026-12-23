@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{277b9996-a1f4-4ca9-84cf-45b20fed649a}" version="1.1">
+	<LODS>
+		<LOD minSize="0.0" ModelFile="kcxo_apron_light_LOD00.gltf"/>
+	</LODS>
+</ModelInfo>

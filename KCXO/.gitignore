@@ -1,3 +1,4 @@
 # MSFS build output
 Packages/
 _PackageInt/
+__pycache__/

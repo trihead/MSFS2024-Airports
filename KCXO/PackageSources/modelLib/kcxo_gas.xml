@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{16844378-61ac-484e-bac7-6bb139e5fe70}" version="1.1">
+	<LODS>
+		<LOD minSize="25" ModelFile="kcxo_gas_LOD00.gltf"/>
+		<LOD minSize="10" ModelFile="kcxo_gas_LOD01.gltf"/>
+		<LOD minSize="4" ModelFile="kcxo_gas_LOD02.gltf"/>
+		<LOD minSize="0" ModelFile="kcxo_gas_LOD03.gltf"/>
+	</LODS>
+</ModelInfo>

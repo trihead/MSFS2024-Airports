@@ -616,13 +616,14 @@
 					"id":"of_bcn_1"
 				},
 				"ASOBO_street_light":{
+					"daytime_intensity":25000,
 					"color":[
 						1,
 						0,
 						0
 					],
-					"intensity":15000,
-					"day_night_cycle":true,
+					"intensity":25000,
+					"day_night_cycle":false,
 					"cone_angle":360,
 					"has_symmetry":false,
 					"flash_frequency":0,
@@ -644,7 +645,7 @@
 			],
 			"translation":[
 				-2.799999952316284,
-				19.30000114440918,
+				19.088000762939455,
 				20.5
 			]
 		},
@@ -654,13 +655,14 @@
 					"id":"of_bcn_2"
 				},
 				"ASOBO_street_light":{
+					"daytime_intensity":25000,
 					"color":[
 						1,
 						0,
 						0
 					],
-					"intensity":15000,
-					"day_night_cycle":true,
+					"intensity":25000,
+					"day_night_cycle":false,
 					"cone_angle":360,
 					"has_symmetry":false,
 					"flash_frequency":0,
@@ -682,7 +684,7 @@
 			],
 			"translation":[
 				-38.599998474121094,
-				19.30000114440918,
+				19.088000762939455,
 				24.5
 			]
 		},
@@ -696,7 +698,7 @@
 			"name":"of_bcnlamp_1",
 			"translation":[
 				-2.799999952316284,
-				19.200000762939453,
+				18.800000762939455,
 				20.5
 			]
 		},
@@ -706,11 +708,11 @@
 					"id":"of_bcnlamp_2"
 				}
 			},
-			"mesh":3,
+			"mesh":2,
 			"name":"of_bcnlamp_2",
 			"translation":[
 				-38.599998474121094,
-				19.200000762939453,
+				18.800000762939455,
 				24.5
 			]
 		}
@@ -879,7 +881,7 @@
 			],
 			"extensions":{
 				"ASOBO_material_emissive":{
-					"emissiveDayMultiplier":0.15000000596046448
+					"emissiveDayMultiplier":1.0
 				}
 			},
 			"extras":{},
@@ -893,6 +895,27 @@
 				],
 				"metallicFactor":1,
 				"roughnessFactor":1
+			}
+		},
+		{
+			"alphaMode":"OPAQUE",
+			"doubleSided":false,
+			"emissiveFactor":[
+				0,
+				0,
+				0
+			],
+			"extras":{},
+			"name":"kcxo_beacon_housing",
+			"pbrMetallicRoughness":{
+				"baseColorFactor":[
+					0.029999999329447746,
+					0.029999999329447746,
+					0.029999999329447746,
+					1
+				],
+				"metallicFactor":0,
+				"roughnessFactor":0.6000000238418579
 			}
 		}
 	],
@@ -988,31 +1011,26 @@
 			]
 		},
 		{
-			"name":"of_bcnlamp_1",
+			"name":"kcxo_beacon_lamp",
 			"primitives":[
 				{
 					"attributes":{
-						"COLOR_0":40,
-						"POSITION":41,
-						"NORMAL":42,
-						"TEXCOORD_0":43
+						"COLOR_0":50,
+						"POSITION":51,
+						"NORMAL":52,
+						"TEXCOORD_0":53
 					},
-					"indices":44,
-					"material":7
-				}
-			]
-		},
-		{
-			"name":"of_bcnlamp_2",
-			"primitives":[
+					"indices":54,
+					"material":8
+				},
 				{
 					"attributes":{
-						"COLOR_0":45,
-						"POSITION":46,
-						"NORMAL":47,
-						"TEXCOORD_0":48
+						"COLOR_0":55,
+						"POSITION":56,
+						"NORMAL":57,
+						"TEXCOORD_0":58
 					},
-					"indices":49,
+					"indices":59,
 					"material":7
 				}
 			]
@@ -1450,6 +1468,88 @@
 			"componentType":5123,
 			"count":504,
 			"type":"SCALAR"
+		},
+		{
+			"bufferView":50,
+			"componentType":5123,
+			"count":600,
+			"normalized":true,
+			"type":"VEC4"
+		},
+		{
+			"bufferView":51,
+			"componentType":5126,
+			"count":600,
+			"max":[
+				0.17409764230251312,
+				0.13892735540866852,
+				0.17363470792770386
+			],
+			"min":[
+				-0.17345015704631805,
+				0.00034531616256572306,
+				-0.17288385331630707
+			],
+			"type":"VEC3"
+		},
+		{
+			"bufferView":52,
+			"componentType":5126,
+			"count":600,
+			"type":"VEC3"
+		},
+		{
+			"bufferView":53,
+			"componentType":5126,
+			"count":600,
+			"type":"VEC2"
+		},
+		{
+			"bufferView":54,
+			"componentType":5123,
+			"count":1557,
+			"type":"SCALAR"
+		},
+		{
+			"bufferView":55,
+			"componentType":5123,
+			"count":541,
+			"normalized":true,
+			"type":"VEC4"
+		},
+		{
+			"bufferView":56,
+			"componentType":5126,
+			"count":541,
+			"max":[
+				0.16813236474990845,
+				0.4499753415584564,
+				0.1684892475605011
+			],
+			"min":[
+				-0.16851145029067993,
+				0.12618954479694366,
+				-0.1684010773897171
+			],
+			"type":"VEC3"
+		},
+		{
+			"bufferView":57,
+			"componentType":5126,
+			"count":541,
+			"type":"VEC3"
+		},
+		{
+			"bufferView":58,
+			"componentType":5126,
+			"count":541,
+			"type":"VEC2"
+		},
+		{
+			"bufferView":59,
+			"componentType":5123,
+			"count":2481,
+			"type":"SCALAR"
 		}
 	],
 	"bufferViews":[
@@ -1752,6 +1852,66 @@
 			"byteLength":1008,
 			"byteOffset":119276,
 			"target":34963
+		},
+		{
+			"buffer":0,
+			"byteLength":4800,
+			"byteOffset":120284,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":7200,
+			"byteOffset":125084,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":7200,
+			"byteOffset":132284,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":4800,
+			"byteOffset":139484,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":3114,
+			"byteOffset":144284,
+			"target":34963
+		},
+		{
+			"buffer":0,
+			"byteLength":4328,
+			"byteOffset":147400,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":6492,
+			"byteOffset":151728,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":6492,
+			"byteOffset":158220,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":4328,
+			"byteOffset":164712,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":4962,
+			"byteOffset":169040,
+			"target":34963
 		}
 	],
 	"samplers":[
@@ -1762,7 +1922,7 @@
 	],
 	"buffers":[
 		{
-			"byteLength":120284,
+			"byteLength":174004,
 			"uri":"kcxo_galaxy_fbo_office_LOD00.bin"
 		}
 	]

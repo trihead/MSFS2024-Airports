@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{9848fbe3-93b4-4e1d-8ae6-2628151f6935}" version="1.1">
+	<LODS>
+		<LOD minSize="0.0" ModelFile="kcxo_galaxy_fbo_office_LOD00.gltf"/>
+	</LODS>
+</ModelInfo>

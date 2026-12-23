@@ -20,6 +20,30 @@
 			<AssetDir>PackageDefinitions\trihead-airport-kcxo\ContentInfo\</AssetDir>
 			<OutputDir>ContentInfo\trihead-airport-kcxo\</OutputDir>
 		</AssetGroup>
+		<AssetGroup Name="trihead-airport-kcxo-hangar-12">
+			<Type Version="1">SimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Landmarks\kcxo_hangar_12\</AssetDir>
+			<OutputDir>SimObjects\Landmarks\kcxo_hangar_12\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="trihead-airport-kcxo-hangar-16">
+			<Type Version="1">SimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Landmarks\kcxo_hangar_16\</AssetDir>
+			<OutputDir>SimObjects\Landmarks\kcxo_hangar_16\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="trihead-airport-kcxo-galaxy-hangar">
+			<Type Version="1">SimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Landmarks\kcxo_galaxy_hangar\</AssetDir>
+			<OutputDir>SimObjects\Landmarks\kcxo_galaxy_hangar\</OutputDir>
+		</AssetGroup>
 		<AssetGroup Name="trihead-airport-kcxo-modellib">
 			<Type Version="1">ModelLib</Type>
 			<Flags>
@@ -35,22 +59,6 @@
 			</Flags>
 			<AssetDir>PackageSources\scene\</AssetDir>
 			<OutputDir>scenery\trihead\kcxo\</OutputDir>
-		</AssetGroup>
-		<AssetGroup Name="trihead-airport-kcxo-hangar-12">
-			<Type Version="0">SimObject</Type>
-			<Flags>
-				<FSXCompatibility>false</FSXCompatibility>
-			</Flags>
-			<AssetDir>PackageSources\SimObjects\Landmarks\kcxo_hangar_12\</AssetDir>
-			<OutputDir>SimObjects\Landmarks\kcxo_hangar_12\</OutputDir>
-		</AssetGroup>
-		<AssetGroup Name="trihead-airport-kcxo-hangar-16">
-			<Type Version="0">SimObject</Type>
-			<Flags>
-				<FSXCompatibility>false</FSXCompatibility>
-			</Flags>
-			<AssetDir>PackageSources\SimObjects\Landmarks\kcxo_hangar_16\</AssetDir>
-			<OutputDir>SimObjects\Landmarks\kcxo_hangar_16\</OutputDir>
 		</AssetGroup>
 	</AssetGroups>
 </AssetPackage>

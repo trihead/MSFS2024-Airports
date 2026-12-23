@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{2af8932c-9102-4a2a-8c80-bc5895019aa8}" version="1.1">
+	<LODS>
+		<LOD minSize="15" ModelFile="kcxo_airport_office_LOD00.gltf"/>
+		<LOD minSize="5" ModelFile="kcxo_airport_office_LOD01.gltf"/>
+		<LOD minSize="0" ModelFile="kcxo_airport_office_LOD02.gltf"/>
+	</LODS>
+</ModelInfo>

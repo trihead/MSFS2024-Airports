@@ -430,6 +430,27 @@
 				0
 			],
 			"extras":{},
+			"name":"MAT_Porch_Terracotta",
+			"pbrMetallicRoughness":{
+				"baseColorFactor":[
+					0.44999998807907104,
+					0.20000000298023224,
+					0.14000000059604645,
+					1
+				],
+				"metallicFactor":0,
+				"roughnessFactor":0.699999988079071
+			}
+		},
+		{
+			"alphaMode":"OPAQUE",
+			"doubleSided":false,
+			"emissiveFactor":[
+				0,
+				0,
+				0
+			],
+			"extras":{},
 			"name":"GAS_BeaconHousing",
 			"pbrMetallicRoughness":{
 				"baseColorFactor":[
@@ -691,7 +712,7 @@
 						"TEXCOORD_0":81
 					},
 					"indices":82,
-					"material":4
+					"material":7
 				}
 			]
 		},
@@ -721,7 +742,7 @@
 						"TEXCOORD_0":90
 					},
 					"indices":91,
-					"material":7
+					"material":8
 				},
 				{
 					"attributes":{
@@ -731,7 +752,7 @@
 						"TEXCOORD_0":95
 					},
 					"indices":96,
-					"material":8
+					"material":9
 				}
 			]
 		}

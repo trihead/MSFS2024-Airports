@@ -37,7 +37,12 @@ for li in range(3):
     path = os.path.join(OUT, f"{NAME}_LOD{li:02d}.gltf")
     print("EXPORT", path, MX.export_blender_3_6(None, bpy.context, path, preset))
     g = json.load(open(path, encoding="utf-8"))
-    print("  meshes", len(g["meshes"]), "lights", len(g.get("extensions", {}).get("KHR_lights_punctual", {}).get("lights", [])))
+    print("  meshes", len(g["meshes"]), "lights", sum("ASOBO_street_light" in n.get("extensions", {}) for n in g["nodes"]))
+    # the exporter silently drops textures it can't reach by relative path (e.g. OUT on another drive)
+    want = {i.name for o in lod.children_recursive if o.type == 'MESH' for m in o.data.materials
+            for i in [m.msfs_base_color_texture] if i}
+    if len(g.get("images", [])) != len(want):
+        raise SystemExit(f"{path}: textures missing, expected {sorted(want)}")
     for m in g["materials"]:
         p = m["pbrMetallicRoughness"]
         print("  ", m["name"], p.get("baseColorFactor"), "metal", p.get("metallicFactor"), "rough", p.get("roughnessFactor"),

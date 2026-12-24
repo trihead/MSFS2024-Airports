@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModelInfo guid="{a4fef170-8fbb-4442-88ba-de0a3ca673de}" version="1.1">
 	<LODS>
-		<LOD minSize="0.0" ModelFile="kcxo_hangar_13_LOD00.gltf"/>
+		<LOD minSize="20" ModelFile="kcxo_hangar_13_LOD00.gltf"/>
+		<LOD minSize="6" ModelFile="kcxo_hangar_13_LOD01.gltf"/>
+		<LOD minSize="0" ModelFile="kcxo_hangar_13_LOD02.gltf"/>
 	</LODS>
 </ModelInfo>

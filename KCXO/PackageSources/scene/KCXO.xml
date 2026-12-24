@@ -3,6 +3,12 @@
 	<SceneryObject displayName="AS_EDJA_ILS" groupIndex="56" lat="30.34341373218630" lon="-95.40516099454139" alt="0.00000000000000" pitch="-0.000396" bank="0.000396" heading="145.968519" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{91FE77F9-5EFE-4E16-A26E-688DDD04EC4A}" scale="0.734050"/>
 	</SceneryObject>
+	<SceneryObject displayName="kcxo_glideslope_14" groupIndex="83" lat="30.36117800000000" lon="-95.41766900000000" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="145.600000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{A42C03F0-CA88-4187-B8C3-46C86E9B7B25}" scale="1.000000"/>
+	</SceneryObject>
+	<SceneryObject displayName="kcxo_localizer_shelter" groupIndex="84" lat="30.34313900000000" lon="-95.40665500000000" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="145.600000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{EC9706E9-4AE4-4E01-97D3-4AFC3DA5F25D}" scale="1.000000"/>
+	</SceneryObject>
 	<SceneryObject displayName="RotatingBeacon_Tower" groupIndex="4" lat="30.35251016357480" lon="-95.41926660171241" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="-179.999995" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{A04B772A-6BBF-4103-B263-D479BCCE71F5}" scale="1.000000"/>
 		<AttachedObject attachpointName="" pitch="0.000000" bank="0.000000" heading="0.000000">

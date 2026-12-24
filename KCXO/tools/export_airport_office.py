@@ -9,7 +9,15 @@ NAME = "kcxo_airport_office"
 GUID = "{2af8932c-9102-4a2a-8c80-bc5895019aa8}"
 MINSIZE = (15, 5, 0)
 
-preset = bpy.context.scene.msfs_multi_exporter_settings_presets[0]
+# same settings as the other KCXO models; selection only, so each file holds one LOD
+presets = bpy.context.scene.msfs_multi_exporter_settings_presets
+preset = presets[0] if len(presets) else presets.add()
+for k, v in dict(enable_msfs_extension=True, export_lights=True, export_texture_dir='texture',
+                 export_keep_originals=True, use_selection=True, use_visible=False, export_yup=True,
+                 export_animations=False, use_unique_id=True, export_copyright='triHead LLC',
+                 export_apply=False, export_materials='EXPORT', export_normals=True,
+                 export_texcoords=True, generate_texturelib=False).items():
+    setattr(preset, k, v)
 msfs_export.Export.msfs_export_settings = preset
 for m in bpy.data.materials:             # flush the msfs_* values before the exporter reads them
     m.update_tag()

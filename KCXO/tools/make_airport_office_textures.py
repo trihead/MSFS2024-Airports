@@ -94,6 +94,7 @@ sign = Image.new("RGBA", (W, H), (16, 16, 20, 0))
 if box[2] > W - 8:
     raise SystemExit("sign text runs off the texture: %s" % (box,))
 sign.putalpha(m)
+sign = sign.resize((2048, 1024), Image.LANCZOS)      # power of two for MSFS; the UVs squeeze it back to 3.2 : 1
 save(sign, "kcxo_office_sign_ALBD.png", alpha=True)
 
 # ---- 11A unit number
